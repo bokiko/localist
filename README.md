@@ -95,17 +95,16 @@ New projects and tool releases from the past week, refreshed daily by the pipeli
 Essentials table above if you want the trusted beginner picks.*
 
 <!-- NEWS:START -->
-*Updated 2026-11-28*
+*Updated 2026-11-29*
 
 **🆕 New & active projects**
 - [AhmadHassan-BTed/Jantt](https://github.com/AhmadHassan-BTed/Jantt) — Create interactive Gantt charts with AI — no code required, free forever. Built-in BYOK AI Copilot (10 providers + Ollama), free cloud rooms, working-calendar CPM, 6 views, · ⭐ 6240
 - [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) — Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server. · ⭐ 1442
 - [RustingStudio/RustingStrata](https://github.com/RustingStudio/RustingStrata) — Pure-Rust LLM inference engine for GGUF (Qwen, DeepSeek, GLM, Hy4, Flint). Runs models bigger than your VRAM on CUDA and Vulkan, with MTP drafts and an OpenAI/Anthropic server. 12 GB RTX 3060 vs · ⭐ 515
-- [w01fb0ss/PiBot](https://github.com/w01fb0ss/PiBot) — Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi. · ⭐ 295
 - [animede/h3-creator-studio](https://github.com/animede/h3-creator-studio) — Local AI creator studio for video, images, music, music videos and short videos — MiniMax-H3 / H3-Image, ACE-Step, AivisSpeech, with VRAM and RAM management for 8–96GB GPUs · ⭐ 209
+- [Reyes196/deepseek-r1-ollama](https://github.com/Reyes196/deepseek-r1-ollama) — DeepSeek R1 Ollama — DeepSeek R1 Local Ollama GUI · ⭐ 204
 
 **📦 Tool releases**
-- [KoboldCpp v1.125](https://github.com/LostRuins/koboldcpp/releases/tag/v1.125) — NEW: Added support from upstream for various new textgen models, including [Inkling 2 Mini]( and [Xing 4.0 29BA4B]( and more Note: The Unsloth quants of inkling currently don't work correctly. Use
 - [KoboldCpp v1.125.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.125.1) — **NEW:** Added support from upstream for various new textgen models, including [Inkling 2 Mini]( and [Xing 4.0 29BA4B]( and more Note: The Unsloth quants of inkling currently don't work correctly.
 - [Ollama v0.40.18](https://github.com/ollama/ollama/releases/tag/v0.40.18) — mlx: fuse Inkling residual mixing on Metal mlxrunner: share tensor helpers and model setup across architectures
 - [Open WebUI v0.13.5](https://github.com/open-webui/open-webui/releases/tag/v0.13.5) — Added **Folder workspaces.** Run your project’s tests in a terminal and try the app in a browser while your chat stays open beside them. Choose the computer and project directory once for the folder.

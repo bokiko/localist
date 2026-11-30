@@ -145,7 +145,12 @@
     "reyes196/deepseek-r1-ollama",
     "niruthiya04/echomind-voice-assistant",
     "sashamit/24-7-ai-orchestrator",
-    "keutonim/vulndog"
+    "keutonim/vulndog",
+    "mays69426/oobabooga-webui",
+    "graysons504/liveportrait-webui",
+    "catherinehosseini/trellis-3d-cuda",
+    "elderrampart/automatic1111-local-ai",
+    "closure5573/facefusion-fp8"
   ],
   "releases": {
     "ollama/ollama": [
@@ -287,41 +292,6 @@
   },
   "history": [
     {
-      "date": "2026-11-23",
-      "discoveries": [
-        {
-          "name": "AhmadHassan-BTed/Jantt",
-          "url": "https://github.com/AhmadHassan-BTed/Jantt",
-          "description": "Create interactive Gantt charts with AI \u2014 no code required, free forever. Built-in BYOK AI Copilot (10 providers + Ollama), free cloud rooms, working-calendar CPM, 6 views,",
-          "stars": 6240,
-          "created_at": "2026-08-28T07:32:35Z"
-        },
-        {
-          "name": "yes999zc/home-mate",
-          "url": "https://github.com/yes999zc/home-mate",
-          "description": "Home Mate \u2014 Sovereign, local-first AI voice runtime, multi-room acoustic mesh arbiter, and Vue 3 console for smart speakers (Xiaomi LX06 & Echo Dot 2)",
-          "stars": 44,
-          "created_at": "2026-11-22T11:47:22Z"
-        },
-        {
-          "name": "Powerdaalembic/LocalAI-VRAMReadyCheck",
-          "url": "https://github.com/Powerdaalembic/LocalAI-VRAMReadyCheck",
-          "description": "Check if your Windows PC can run Ollama, LM Studio, or ComfyUI locally: audit GPU VRAM, CUDA/Vulkan support, RAM, and get exact GGUF/Flux model recommendations.",
-          "stars": 33,
-          "created_at": "2026-11-23T11:36:39Z"
-        }
-      ],
-      "releases": [
-        {
-          "tool": "KoboldCpp",
-          "repo": "LostRuins/koboldcpp",
-          "version": "v1.125.1",
-          "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.125.1",
-          "notes": "**NEW:** Added support from upstream for various new textgen models, including [Inkling 2 Mini]( and [Xing 4.0 29BA4B]( and more Note: The Unsloth quants of inkling currently don't work correctly."
-        }
-      ]
-    },
-    {
       "date": "2026-11-24",
       "discoveries": [],
       "releases": [
@@ -453,6 +423,47 @@
           "description": "A local proxy companion for active vulnerability hunting. It watches the requests you send at a bug bounty or pentest target and highlights the ones matching known vuln patterns from 456k",
           "stars": 35,
           "created_at": "2026-11-23T10:48:35Z"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "date": "2026-11-30",
+      "discoveries": [
+        {
+          "name": "mays69426/oobabooga-webui",
+          "url": "https://github.com/mays69426/oobabooga-webui",
+          "description": "Oobabooga \u2014 Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4).",
+          "stars": 616,
+          "created_at": "2026-11-30T03:35:52Z"
+        },
+        {
+          "name": "Graysons504/liveportrait-webui",
+          "url": "https://github.com/Graysons504/liveportrait-webui",
+          "description": "LivePortrait \u2014 Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.5.5).",
+          "stars": 610,
+          "created_at": "2026-11-29T23:11:10Z"
+        },
+        {
+          "name": "catherinehosseini/trellis-3d-cuda",
+          "url": "https://github.com/catherinehosseini/trellis-3d-cuda",
+          "description": "TRELLIS 3D \u2014 Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.2.1).",
+          "stars": 506,
+          "created_at": "2026-11-30T03:42:52Z"
+        },
+        {
+          "name": "elderrampart/automatic1111-local-ai",
+          "url": "https://github.com/elderrampart/automatic1111-local-ai",
+          "description": "Automatic1111 \u2014 Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v1.6.1).",
+          "stars": 403,
+          "created_at": "2026-11-30T03:29:19Z"
+        },
+        {
+          "name": "closure5573/facefusion-fp8",
+          "url": "https://github.com/closure5573/facefusion-fp8",
+          "description": "FaceFusion \u2014 Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.1.8).",
+          "stars": 397,
+          "created_at": "2026-11-30T03:33:24Z"
         }
       ],
       "releases": []

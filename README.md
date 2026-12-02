@@ -95,7 +95,7 @@ New projects and tool releases from the past week, refreshed daily by the pipeli
 Essentials table above if you want the trusted beginner picks.*
 
 <!-- NEWS:START -->
-*Updated 2026-11-30*
+*Updated 2026-12-02*
 
 **🆕 New & active projects**
 - [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) — Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server. · ⭐ 1442
@@ -105,8 +105,6 @@ Essentials table above if you want the trusted beginner picks.*
 - [catherinehosseini/trellis-3d-cuda](https://github.com/catherinehosseini/trellis-3d-cuda) — TRELLIS 3D — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.2.1). · ⭐ 506
 
 **📦 Tool releases**
-- [Ollama v0.40.18](https://github.com/ollama/ollama/releases/tag/v0.40.18) — mlx: fuse Inkling residual mixing on Metal mlxrunner: share tensor helpers and model setup across architectures
-- [Open WebUI v0.13.5](https://github.com/open-webui/open-webui/releases/tag/v0.13.5) — Added **Folder workspaces.** Run your project’s tests in a terminal and try the app in a browser while your chat stays open beside them. Choose the computer and project directory once for the folder.
 - [llama.cpp v1.1.0](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0) — Overview llama.cpp v1.1.0 adds the Inkling 2 family (base, Mini and DSpark), Domyn Edge 4B, Zaya1 8B, RAON-1-mini and Hy4 flash, splits DFlash speculative decoding into separate draft methods, and
 - [LM Studio 1.2.3](https://lmstudio.ai/changelog/bionic-v1.2.3)
 - [Ollama v0.40.19](https://github.com/ollama/ollama/releases/tag/v0.40.19) — inkling2: faster short histories, draft proposals and conv snapshots mlxrunner: compact Engram history buffers

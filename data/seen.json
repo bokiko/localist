@@ -150,7 +150,12 @@
     "graysons504/liveportrait-webui",
     "catherinehosseini/trellis-3d-cuda",
     "elderrampart/automatic1111-local-ai",
-    "closure5573/facefusion-fp8"
+    "closure5573/facefusion-fp8",
+    "umbercellar/fish-speech-local-ai",
+    "seleniumartifact/t2i-fp8",
+    "pinepointer/valorant-external-cheat-x64",
+    "kettlequorum/facefusion-3-cuda-x64",
+    "herongcc/kohya-ss-gui-local-ai-win64"
   ],
   "releases": {
     "ollama/ollama": [
@@ -292,47 +297,6 @@
   },
   "history": [
     {
-      "date": "2026-11-24",
-      "discoveries": [],
-      "releases": [
-        {
-          "tool": "Ollama",
-          "repo": "ollama/ollama",
-          "version": "v0.40.18",
-          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.18",
-          "notes": "mlx: fuse Inkling residual mixing on Metal mlxrunner: share tensor helpers and model setup across architectures"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "discoveries": [
-        {
-          "name": "manuelgscom/rumor-village",
-          "url": "https://github.com/manuelgscom/rumor-village",
-          "description": "A rumor simulation game with an AI trained for it: 100 villagers driven by a fine-tuned local LLM, in real time on one consumer GPU (llama.cpp, CUDA or Vulkan). Offline, no accounts. Linux and",
-          "stars": 33,
-          "created_at": "2026-11-22T18:48:58Z"
-        },
-        {
-          "name": "enwove/flyx",
-          "url": "https://github.com/enwove/flyx",
-          "description": "Zero-dependency local LLM inference engine in a ~50 MB binary \u2014 native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
-          "stars": 32,
-          "created_at": "2026-11-23T08:48:17Z"
-        }
-      ],
-      "releases": [
-        {
-          "tool": "Open WebUI",
-          "repo": "open-webui/open-webui",
-          "version": "v0.13.5",
-          "url": "https://github.com/open-webui/open-webui/releases/tag/v0.13.5",
-          "notes": "Added **Folder workspaces.** Run your project\u2019s tests in a terminal and try the app in a browser while your chat stays open beside them. Choose the computer and project directory once for the folder."
-        }
-      ]
-    },
-    {
       "date": "2026-11-26",
       "discoveries": [
         {
@@ -464,6 +428,47 @@
           "description": "FaceFusion \u2014 Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.1.8).",
           "stars": 397,
           "created_at": "2026-11-30T03:33:24Z"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "date": "2026-12-02",
+      "discoveries": [
+        {
+          "name": "umbercellar/fish-speech-local-ai",
+          "url": "https://github.com/umbercellar/fish-speech-local-ai",
+          "description": "Fish Speech Local Ai, Fish Speech Local Ai Windows, Fish Speech Local Ai, Fish Speech",
+          "stars": 315,
+          "created_at": "2026-11-30T03:41:24Z"
+        },
+        {
+          "name": "seleniumartifact/t2i-fp8",
+          "url": "https://github.com/seleniumartifact/t2i-fp8",
+          "description": "T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8",
+          "stars": 283,
+          "created_at": "2026-11-30T03:57:02Z"
+        },
+        {
+          "name": "pinepointer/valorant-external-cheat-x64",
+          "url": "https://github.com/pinepointer/valorant-external-cheat-x64",
+          "description": "Valorant Cheat, Valorant Cheats, Valorant Hack, Valorant External ESP Aimbot Triggerbot, Valorant, Valorant Windows x64 Portable, Valorant Local AI WebUI FP8 CUDA Download, Valorant External Cheat",
+          "stars": 275,
+          "created_at": "2026-11-30T02:14:41Z"
+        },
+        {
+          "name": "kettlequorum/facefusion-3-cuda-x64",
+          "url": "https://github.com/kettlequorum/facefusion-3-cuda-x64",
+          "description": "FaceFusion 3, FaceFusion 3 Windows x64 Portable, FaceFusion 3 Local AI WebUI FP8 CUDA Download, Facefusion 3 Cuda",
+          "stars": 260,
+          "created_at": "2026-11-30T02:08:41Z"
+        },
+        {
+          "name": "herongcc/kohya-ss-gui-local-ai-win64",
+          "url": "https://github.com/herongcc/kohya-ss-gui-local-ai-win64",
+          "description": "Kohya SS GUI, Kohya SS GUI Windows x64 Portable, Kohya SS GUI Local AI WebUI FP8 CUDA Download, Kohya SS Gui Local AI",
+          "stars": 252,
+          "created_at": "2026-11-30T05:32:12Z"
         }
       ],
       "releases": []

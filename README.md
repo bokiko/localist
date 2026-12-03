@@ -95,19 +95,19 @@ New projects and tool releases from the past week, refreshed daily by the pipeli
 Essentials table above if you want the trusted beginner picks.*
 
 <!-- NEWS:START -->
-*Updated 2026-12-02*
+*Updated 2026-12-03*
 
 **🆕 New & active projects**
-- [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) — Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server. · ⭐ 1442
 - [mays69426/oobabooga-webui](https://github.com/mays69426/oobabooga-webui) — Oobabooga — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4). · ⭐ 616
 - [Graysons504/liveportrait-webui](https://github.com/Graysons504/liveportrait-webui) — LivePortrait — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.5.5). · ⭐ 610
 - [RustingStudio/RustingStrata](https://github.com/RustingStudio/RustingStrata) — Pure-Rust LLM inference engine for GGUF (Qwen, DeepSeek, GLM, Hy4, Flint). Runs models bigger than your VRAM on CUDA and Vulkan, with MTP drafts and an OpenAI/Anthropic server. 12 GB RTX 3060 vs · ⭐ 515
 - [catherinehosseini/trellis-3d-cuda](https://github.com/catherinehosseini/trellis-3d-cuda) — TRELLIS 3D — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.2.1). · ⭐ 506
+- [elderrampart/automatic1111-local-ai](https://github.com/elderrampart/automatic1111-local-ai) — Automatic1111 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v1.6.1). · ⭐ 403
 
 **📦 Tool releases**
-- [llama.cpp v1.1.0](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0) — Overview llama.cpp v1.1.0 adds the Inkling 2 family (base, Mini and DSpark), Domyn Edge 4B, Zaya1 8B, RAON-1-mini and Hy4 flash, splits DFlash speculative decoding into separate draft methods, and
-- [LM Studio 1.2.3](https://lmstudio.ai/changelog/bionic-v1.2.3)
 - [Ollama v0.40.19](https://github.com/ollama/ollama/releases/tag/v0.40.19) — inkling2: faster short histories, draft proposals and conv snapshots mlxrunner: compact Engram history buffers
+- [ComfyUI v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0) — Add Partner Node PR title check Preserve frontend contract evidence in CodeRabbit reviews
+- [LM Studio 1.2.4](https://lmstudio.ai/changelog/bionic-v1.2.4)
 <!-- NEWS:END -->
 
 [Full news archive →](news/)

@@ -160,7 +160,10 @@
     "pymodel/verdict",
     "minhdevtry/agy-byom",
     "lrahimi24/applio-fp8",
-    "stokerreplica8211/pony-fp8-x64"
+    "stokerreplica8211/pony-fp8-x64",
+    "seearms/keystone",
+    "boltdiaqueduct/voicestudio-local",
+    "maddiedreese/shard"
   ],
   "releases": {
     "ollama/ollama": [
@@ -206,7 +209,9 @@
       "v0.40.15",
       "v0.40.16",
       "v0.40.18",
-      "v0.40.19"
+      "v0.40.19",
+      "v0.40.21",
+      "v0.40.20"
     ],
     "vllm-project/vllm": [
       "v0.25.1",
@@ -302,26 +307,6 @@
     "https://lmstudio.ai/changelog": "1.2.4"
   },
   "history": [
-    {
-      "date": "2026-11-27",
-      "discoveries": [
-        {
-          "name": "RustingStudio/RustingStrata",
-          "url": "https://github.com/RustingStudio/RustingStrata",
-          "description": "Pure-Rust LLM inference engine for GGUF (Qwen, DeepSeek, GLM, Hy4, Flint). Runs models bigger than your VRAM on CUDA and Vulkan, with MTP drafts and an OpenAI/Anthropic server. 12 GB RTX 3060 vs",
-          "stars": 515,
-          "created_at": "2026-10-10T10:42:11Z"
-        },
-        {
-          "name": "animede/h3-creator-studio",
-          "url": "https://github.com/animede/h3-creator-studio",
-          "description": "Local AI creator studio for video, images, music, music videos and short videos \u2014 MiniMax-H3 / H3-Image, ACE-Step, AivisSpeech, with VRAM and RAM management for 8\u201396GB GPUs",
-          "stars": 209,
-          "created_at": "2026-11-22T03:09:51Z"
-        }
-      ],
-      "releases": []
-    },
     {
       "date": "2026-11-28",
       "discoveries": [
@@ -504,6 +489,48 @@
           "version": "1.2.4",
           "url": "https://lmstudio.ai/changelog/bionic-v1.2.4",
           "notes": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "discoveries": [
+        {
+          "name": "seeARMS/keystone",
+          "url": "https://github.com/seeARMS/keystone",
+          "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+          "stars": 264,
+          "created_at": "2026-12-01T19:40:17Z"
+        },
+        {
+          "name": "Boltdiaqueduct/VoiceStudio-Local",
+          "url": "https://github.com/Boltdiaqueduct/VoiceStudio-Local",
+          "description": "Community fork of VoiceStudio \u2014 the fully-local, open-source ElevenLabs alternative: voice cloning, dubbing, transcription and audiobooks in 646 languages, packaged as a portable Windows app with",
+          "stars": 208,
+          "created_at": "2026-12-04T00:16:11Z"
+        },
+        {
+          "name": "maddiedreese/shard",
+          "url": "https://github.com/maddiedreese/shard",
+          "description": "Pool compute and memory across Macs and Windows PCs over Ethernet to run bigger GGUF models locally with llama.cpp RPC.",
+          "stars": 54,
+          "created_at": "2026-12-02T02:07:34Z"
+        }
+      ],
+      "releases": [
+        {
+          "tool": "Ollama",
+          "repo": "ollama/ollama",
+          "version": "v0.40.21",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+          "notes": "Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available."
+        },
+        {
+          "tool": "Ollama",
+          "repo": "ollama/ollama",
+          "version": "v0.40.20",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+          "notes": "Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows."
         }
       ]
     }

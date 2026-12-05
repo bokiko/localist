@@ -163,7 +163,8 @@
     "stokerreplica8211/pony-fp8-x64",
     "seearms/keystone",
     "boltdiaqueduct/voicestudio-local",
-    "maddiedreese/shard"
+    "maddiedreese/shard",
+    "okimesem1983/blender-ai-mcp-addon"
   ],
   "releases": {
     "ollama/ollama": [
@@ -241,7 +242,8 @@
       "v1.124.1",
       "v1.124.2",
       "v1.125",
-      "v1.125.1"
+      "v1.125.1",
+      "v1.126"
     ],
     "Comfy-Org/ComfyUI": [
       "v0.28.0",
@@ -300,41 +302,14 @@
       "v0.4.1",
       "v0.6.0",
       "v1.0.0",
-      "v1.1.0"
+      "v1.1.0",
+      "v1.1.1"
     ]
   },
   "changelog_pages": {
-    "https://lmstudio.ai/changelog": "1.2.4"
+    "https://lmstudio.ai/changelog": "1.2.5"
   },
   "history": [
-    {
-      "date": "2026-11-28",
-      "discoveries": [
-        {
-          "name": "Reyes196/deepseek-r1-ollama",
-          "url": "https://github.com/Reyes196/deepseek-r1-ollama",
-          "description": "DeepSeek R1 Ollama \u2014 DeepSeek R1 Local Ollama GUI",
-          "stars": 204,
-          "created_at": "2026-11-28T02:46:42Z"
-        },
-        {
-          "name": "Niruthiya04/echomind-voice-assistant",
-          "url": "https://github.com/Niruthiya04/echomind-voice-assistant",
-          "description": "EchoMind: Local-First Voice Memory Assistant with Live Transcription and Private RAG",
-          "stars": 193,
-          "created_at": "2026-11-26T21:28:00Z"
-        }
-      ],
-      "releases": [
-        {
-          "tool": "Ollama",
-          "repo": "ollama/ollama",
-          "version": "v0.40.19",
-          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
-          "notes": "inkling2: faster short histories, draft proposals and conv snapshots mlxrunner: compact Engram history buffers"
-        }
-      ]
-    },
     {
       "date": "2026-11-29",
       "discoveries": [
@@ -531,6 +506,40 @@
           "version": "v0.40.20",
           "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
           "notes": "Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "discoveries": [
+        {
+          "name": "okimesem1983/blender-ai-mcp-addon",
+          "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+          "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python",
+          "stars": 657,
+          "created_at": "2026-12-04T15:18:15Z"
+        }
+      ],
+      "releases": [
+        {
+          "tool": "llama.cpp",
+          "repo": "ggml-org/llama.cpp",
+          "version": "v1.1.1",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+          "notes": "Overview llama.cpp v1.1.1 adds Qwen4-35B-A3B, Amazon-FMR/Ergo (1.1T MoE), clef-omni, Apertus v1.5 text support and MiniCPM5 MoE, reworks the decision-model batch API into pool spans and attention"
+        },
+        {
+          "tool": "KoboldCpp",
+          "repo": "LostRuins/koboldcpp",
+          "version": "v1.126",
+          "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126",
+          "notes": "**NEW:** Added support from upstream for various new textgen models, including [Qwen4-35B-A3B]( and Ergo and more Usually Qwen4 models are distributed in two parts. The `00001` will be the model, and"
+        },
+        {
+          "tool": "LM Studio",
+          "version": "1.2.5",
+          "url": "https://lmstudio.ai/changelog/bionic-v1.2.5",
+          "notes": ""
         }
       ]
     }

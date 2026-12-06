@@ -164,7 +164,12 @@
     "seearms/keystone",
     "boltdiaqueduct/voicestudio-local",
     "maddiedreese/shard",
-    "okimesem1983/blender-ai-mcp-addon"
+    "okimesem1983/blender-ai-mcp-addon",
+    "toothulcompact/flux-local-ai-portable",
+    "topdeliverer/flux-local-ai-windows",
+    "neogrubstare/hunyuan3d-2-portable-webui",
+    "ministerfoster/hunyuan3d-2-webui-windows",
+    "phasekruwrath/dify-ai-webui-portable"
   ],
   "releases": {
     "ollama/ollama": [
@@ -243,7 +248,8 @@
       "v1.124.2",
       "v1.125",
       "v1.125.1",
-      "v1.126"
+      "v1.126",
+      "v1.126.1"
     ],
     "Comfy-Org/ComfyUI": [
       "v0.28.0",
@@ -310,26 +316,6 @@
     "https://lmstudio.ai/changelog": "1.2.5"
   },
   "history": [
-    {
-      "date": "2026-11-29",
-      "discoveries": [
-        {
-          "name": "SashaMIT/24-7-ai-orchestrator",
-          "url": "https://github.com/SashaMIT/24-7-ai-orchestrator",
-          "description": "Blueprint for a hybrid AI lab: one Claude Code session orchestrates frontier AIs and local models 24/7. Setup, specs, pipeline, lessons, templates.",
-          "stars": 67,
-          "created_at": "2026-11-28T02:46:13Z"
-        },
-        {
-          "name": "Keutonim/VulnDog",
-          "url": "https://github.com/Keutonim/VulnDog",
-          "description": "A local proxy companion for active vulnerability hunting. It watches the requests you send at a bug bounty or pentest target and highlights the ones matching known vuln patterns from 456k",
-          "stars": 35,
-          "created_at": "2026-11-23T10:48:35Z"
-        }
-      ],
-      "releases": []
-    },
     {
       "date": "2026-11-30",
       "discoveries": [
@@ -540,6 +526,55 @@
           "version": "1.2.5",
           "url": "https://lmstudio.ai/changelog/bionic-v1.2.5",
           "notes": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "discoveries": [
+        {
+          "name": "Toothulcompact/Flux-Local-Ai-Portable",
+          "url": "https://github.com/Toothulcompact/Flux-Local-Ai-Portable",
+          "description": "Flux Local Ai provides a portable Windows x64 distribution with an optional overlay, configurable keys, and local settings management.",
+          "stars": 62,
+          "created_at": "2026-12-06T00:07:08Z"
+        },
+        {
+          "name": "TopDeliverer/Flux-Local-Ai-Windows",
+          "url": "https://github.com/TopDeliverer/Flux-Local-Ai-Windows",
+          "description": "Flux Local Ai is a standalone Windows x64 distribution with configurable hotkeys, an optional on-screen panel, and local profiles.",
+          "stars": 62,
+          "created_at": "2026-12-06T00:07:09Z"
+        },
+        {
+          "name": "NeoGrubStare/Hunyuan3D-2-Portable-WebUI",
+          "url": "https://github.com/NeoGrubStare/Hunyuan3D-2-Portable-WebUI",
+          "description": "Hunyuan3D 2 Webui offers a self-contained Windows x64 package with a module loader, local settings, and optional overlay controls.",
+          "stars": 62,
+          "created_at": "2026-12-06T00:04:37Z"
+        },
+        {
+          "name": "MinisterFoster/Hunyuan3D-2-WebUI-Windows",
+          "url": "https://github.com/MinisterFoster/Hunyuan3D-2-WebUI-Windows",
+          "description": "Hunyuan3D 2 Webui provides a portable Windows x64 package with local configuration, profiles, and optional hotkey and overlay support.",
+          "stars": 62,
+          "created_at": "2026-12-06T00:04:25Z"
+        },
+        {
+          "name": "Phasekruwrath/Dify-Ai-Webui-Portable",
+          "url": "https://github.com/Phasekruwrath/Dify-Ai-Webui-Portable",
+          "description": "Dify Ai Webui provides a portable Windows x64 package with local configuration, an optional overlay, and remappable hotkeys.",
+          "stars": 62,
+          "created_at": "2026-12-06T00:09:20Z"
+        }
+      ],
+      "releases": [
+        {
+          "tool": "KoboldCpp",
+          "repo": "LostRuins/koboldcpp",
+          "version": "v1.126.1",
+          "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.1",
+          "notes": "**NEW:** Added support from upstream for various new textgen models, including [Qwen4-35B-A3B]( and Ergo and more Usually Qwen4 models are distributed in two parts. The `00001` will be the model, and"
         }
       ]
     }

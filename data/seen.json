@@ -169,7 +169,12 @@
     "topdeliverer/flux-local-ai-windows",
     "neogrubstare/hunyuan3d-2-portable-webui",
     "ministerfoster/hunyuan3d-2-webui-windows",
-    "phasekruwrath/dify-ai-webui-portable"
+    "phasekruwrath/dify-ai-webui-portable",
+    "alexsergivan/kwant",
+    "liebridunin1973/meshmuse",
+    "wiseaser/qwen4-35b-on-8gb-vram-80toks",
+    "tileareanurture/flux-local-ai",
+    "roninjournal/dify-ai-webui-x64"
   ],
   "releases": {
     "ollama/ollama": [
@@ -249,7 +254,8 @@
       "v1.125",
       "v1.125.1",
       "v1.126",
-      "v1.126.1"
+      "v1.126.1",
+      "v1.126.2"
     ],
     "Comfy-Org/ComfyUI": [
       "v0.28.0",
@@ -316,47 +322,6 @@
     "https://lmstudio.ai/changelog": "1.2.5"
   },
   "history": [
-    {
-      "date": "2026-11-30",
-      "discoveries": [
-        {
-          "name": "mays69426/oobabooga-webui",
-          "url": "https://github.com/mays69426/oobabooga-webui",
-          "description": "Oobabooga \u2014 Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4).",
-          "stars": 616,
-          "created_at": "2026-11-30T03:35:52Z"
-        },
-        {
-          "name": "Graysons504/liveportrait-webui",
-          "url": "https://github.com/Graysons504/liveportrait-webui",
-          "description": "LivePortrait \u2014 Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.5.5).",
-          "stars": 610,
-          "created_at": "2026-11-29T23:11:10Z"
-        },
-        {
-          "name": "catherinehosseini/trellis-3d-cuda",
-          "url": "https://github.com/catherinehosseini/trellis-3d-cuda",
-          "description": "TRELLIS 3D \u2014 Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.2.1).",
-          "stars": 506,
-          "created_at": "2026-11-30T03:42:52Z"
-        },
-        {
-          "name": "elderrampart/automatic1111-local-ai",
-          "url": "https://github.com/elderrampart/automatic1111-local-ai",
-          "description": "Automatic1111 \u2014 Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v1.6.1).",
-          "stars": 403,
-          "created_at": "2026-11-30T03:29:19Z"
-        },
-        {
-          "name": "closure5573/facefusion-fp8",
-          "url": "https://github.com/closure5573/facefusion-fp8",
-          "description": "FaceFusion \u2014 Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.1.8).",
-          "stars": 397,
-          "created_at": "2026-11-30T03:33:24Z"
-        }
-      ],
-      "releases": []
-    },
     {
       "date": "2026-12-02",
       "discoveries": [
@@ -574,6 +539,55 @@
           "repo": "LostRuins/koboldcpp",
           "version": "v1.126.1",
           "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.1",
+          "notes": "**NEW:** Added support from upstream for various new textgen models, including [Qwen4-35B-A3B]( and Ergo and more Usually Qwen4 models are distributed in two parts. The `00001` will be the model, and"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "discoveries": [
+        {
+          "name": "alexsergivan/kwant",
+          "url": "https://github.com/alexsergivan/kwant",
+          "description": "Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines. Open-source, self-hosted alternative to Grok Bot, Claude Duet and OpenAI dots.",
+          "stars": 712,
+          "created_at": "2026-10-22T18:41:24Z"
+        },
+        {
+          "name": "liebridunin1973/meshmuse",
+          "url": "https://github.com/liebridunin1973/meshmuse",
+          "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+          "stars": 252,
+          "created_at": "2026-12-07T01:16:07Z"
+        },
+        {
+          "name": "wiseaser/qwen4-35b-on-8gb-vram-80toks",
+          "url": "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks",
+          "description": "Qwen4-35B-A3B (UD-IQ4_XS) on a single RTX 3060 8GB + 32GB RAM with the Strata 0.1.74 engine: 87 tok/s peak decode, ~70 tok/s daily, 1483 tok/s prefill. Measured config and data.",
+          "stars": 149,
+          "created_at": "2026-12-05T18:08:48Z"
+        },
+        {
+          "name": "TileAreaNurture/Flux-Local-Ai",
+          "url": "https://github.com/TileAreaNurture/Flux-Local-Ai",
+          "description": "Flux Local Ai is a portable Windows x64 package with an optional overlay, remappable hotkeys, and local configuration profiles.",
+          "stars": 112,
+          "created_at": "2026-12-06T00:07:03Z"
+        },
+        {
+          "name": "RoninJournal/Dify-Ai-Webui-x64",
+          "url": "https://github.com/RoninJournal/Dify-Ai-Webui-x64",
+          "description": "Dify Ai Webui offers a portable x64 Windows distribution with local profiles, startup component loading, and optional hotkeys.",
+          "stars": 112,
+          "created_at": "2026-12-06T00:09:38Z"
+        }
+      ],
+      "releases": [
+        {
+          "tool": "KoboldCpp",
+          "repo": "LostRuins/koboldcpp",
+          "version": "v1.126.2",
+          "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2",
           "notes": "**NEW:** Added support from upstream for various new textgen models, including [Qwen4-35B-A3B]( and Ergo and more Usually Qwen4 models are distributed in two parts. The `00001` will be the model, and"
         }
       ]

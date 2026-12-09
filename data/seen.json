@@ -179,7 +179,10 @@
     "harsh0704h/unsloth-windows-local-ai-dalelor",
     "mehmoodmughal0019-gif/pinokio-local-ai",
     "potnuruharshavardhan77319-bit/forge-webui-local-ai",
-    "devilsenseibrace/deepfacelab-portable"
+    "devilsenseibrace/deepfacelab-portable",
+    "nexustrerouse/hunyuan3d-2-webui-portable",
+    "lotar/inkling-2-mini-rtx",
+    "atharhive/niti"
   ],
   "releases": {
     "ollama/ollama": [
@@ -326,50 +329,9 @@
     ]
   },
   "changelog_pages": {
-    "https://lmstudio.ai/changelog": "1.2.5"
+    "https://lmstudio.ai/changelog": "1.2.6"
   },
   "history": [
-    {
-      "date": "2026-12-02",
-      "discoveries": [
-        {
-          "name": "umbercellar/fish-speech-local-ai",
-          "url": "https://github.com/umbercellar/fish-speech-local-ai",
-          "description": "Fish Speech Local Ai, Fish Speech Local Ai Windows, Fish Speech Local Ai, Fish Speech",
-          "stars": 315,
-          "created_at": "2026-11-30T03:41:24Z"
-        },
-        {
-          "name": "seleniumartifact/t2i-fp8",
-          "url": "https://github.com/seleniumartifact/t2i-fp8",
-          "description": "T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8",
-          "stars": 283,
-          "created_at": "2026-11-30T03:57:02Z"
-        },
-        {
-          "name": "pinepointer/valorant-external-cheat-x64",
-          "url": "https://github.com/pinepointer/valorant-external-cheat-x64",
-          "description": "Valorant Cheat, Valorant Cheats, Valorant Hack, Valorant External ESP Aimbot Triggerbot, Valorant, Valorant Windows x64 Portable, Valorant Local AI WebUI FP8 CUDA Download, Valorant External Cheat",
-          "stars": 275,
-          "created_at": "2026-11-30T02:14:41Z"
-        },
-        {
-          "name": "kettlequorum/facefusion-3-cuda-x64",
-          "url": "https://github.com/kettlequorum/facefusion-3-cuda-x64",
-          "description": "FaceFusion 3, FaceFusion 3 Windows x64 Portable, FaceFusion 3 Local AI WebUI FP8 CUDA Download, Facefusion 3 Cuda",
-          "stars": 260,
-          "created_at": "2026-11-30T02:08:41Z"
-        },
-        {
-          "name": "herongcc/kohya-ss-gui-local-ai-win64",
-          "url": "https://github.com/herongcc/kohya-ss-gui-local-ai-win64",
-          "description": "Kohya SS GUI, Kohya SS GUI Windows x64 Portable, Kohya SS GUI Local AI WebUI FP8 CUDA Download, Kohya SS Gui Local AI",
-          "stars": 252,
-          "created_at": "2026-11-30T05:32:12Z"
-        }
-      ],
-      "releases": []
-    },
     {
       "date": "2026-12-03",
       "discoveries": [
@@ -652,6 +614,40 @@
           "version": "v0.14.0",
           "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.0",
           "notes": "Added **Sharing with teams.** Share a project folder, model or knowledge base with a team, then pin it on the team\u2019s overview so members can find it. When an admin enables Teams and grants creation"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "discoveries": [
+        {
+          "name": "Nexustrerouse/Hunyuan3D-2-WebUI-Portable",
+          "url": "https://github.com/Nexustrerouse/Hunyuan3D-2-WebUI-Portable",
+          "description": "Hunyuan3D 2 Webui packages a local AI web UI for Windows x64 with portable settings, profiles, and remappable hotkeys.",
+          "stars": 81,
+          "created_at": "2026-12-06T00:04:47Z"
+        },
+        {
+          "name": "lotar/inkling-2-mini-rtx",
+          "url": "https://github.com/lotar/inkling-2-mini-rtx",
+          "description": "Open-source TensorFold v6h + Consensus v5.5/v3.3 local inference recipe for Inkling-2-Mini (NVFP4, 262K ctx) on RTX 5090 (32 GB) & RTX PRO 6000 (96 GB)",
+          "stars": 63,
+          "created_at": "2026-12-04T16:29:58Z"
+        },
+        {
+          "name": "atharhive/niti",
+          "url": "https://github.com/atharhive/niti",
+          "description": "Niti (\u0928\u0940\u0924\u093f): fully local autonomous AI agent for CA firms",
+          "stars": 60,
+          "created_at": "2026-12-04T22:50:53Z"
+        }
+      ],
+      "releases": [
+        {
+          "tool": "LM Studio",
+          "version": "1.2.6",
+          "url": "https://lmstudio.ai/changelog/bionic-v1.2.6",
+          "notes": ""
         }
       ]
     }

@@ -95,14 +95,14 @@ New projects and tool releases from the past week, refreshed daily by the pipeli
 Essentials table above if you want the trusted beginner picks.*
 
 <!-- NEWS:START -->
-*Updated 2026-12-08*
+*Updated 2026-12-09*
 
 **🆕 New & active projects**
 - [alexsergivan/kwant](https://github.com/alexsergivan/kwant) — Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines. Open-source, self-hosted alternative to Grok Bot, Claude Duet and OpenAI dots. · ⭐ 712
 - [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python · ⭐ 657
-- [umbercellar/fish-speech-local-ai](https://github.com/umbercellar/fish-speech-local-ai) — Fish Speech Local Ai, Fish Speech Local Ai Windows, Fish Speech Local Ai, Fish Speech · ⭐ 315
-- [seleniumartifact/t2i-fp8](https://github.com/seleniumartifact/t2i-fp8) — T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8 · ⭐ 283
-- [pinepointer/valorant-external-cheat-x64](https://github.com/pinepointer/valorant-external-cheat-x64) — Valorant Cheat, Valorant Cheats, Valorant Hack, Valorant External ESP Aimbot Triggerbot, Valorant, Valorant Windows x64 Portable, Valorant Local AI WebUI FP8 CUDA Download, Valorant External Cheat · ⭐ 275
+- [seeARMS/keystone](https://github.com/seeARMS/keystone) — A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. · ⭐ 264
+- [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect. · ⭐ 252
+- [PrivateInverter/ComfyUI](https://github.com/PrivateInverter/ComfyUI) — Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible. · ⭐ 215
 
 **📦 Tool releases**
 - [ComfyUI v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0) — Add Partner Node PR title check Preserve frontend contract evidence in CodeRabbit reviews
@@ -116,6 +116,7 @@ Essentials table above if you want the trusted beginner picks.*
 - [KoboldCpp v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2) — **NEW:** Added support from upstream for various new textgen models, including [Qwen4-35B-A3B]( and Ergo and more Usually Qwen4 models are distributed in two parts. The `00001` will be the model, and
 - [vLLM v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) — This release features 1709 commits from 571 contributors (193 new)! **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D
 - [Open WebUI v0.14.0](https://github.com/open-webui/open-webui/releases/tag/v0.14.0) — Added **Sharing with teams.** Share a project folder, model or knowledge base with a team, then pin it on the team’s overview so members can find it. When an admin enables Teams and grants creation
+- [LM Studio 1.2.6](https://lmstudio.ai/changelog/bionic-v1.2.6)
 <!-- NEWS:END -->
 
 [Full news archive →](news/)

@@ -182,7 +182,12 @@
     "devilsenseibrace/deepfacelab-portable",
     "nexustrerouse/hunyuan3d-2-webui-portable",
     "lotar/inkling-2-mini-rtx",
-    "atharhive/niti"
+    "atharhive/niti",
+    "thinkoffapp/tensorfold-iphone",
+    "scorp1o117/plinth",
+    "thinkoffapp/tensorfold-android",
+    "listill/tunesync",
+    "cwdaniel/medvault"
   ],
   "releases": {
     "ollama/ollama": [
@@ -288,7 +293,8 @@
       "v0.44.0",
       "v0.45.0",
       "v0.46.0",
-      "v0.47.0"
+      "v0.47.0",
+      "v0.48.0"
     ],
     "janhq/jan": [
       "v0.8.4",
@@ -332,61 +338,6 @@
     "https://lmstudio.ai/changelog": "1.2.6"
   },
   "history": [
-    {
-      "date": "2026-12-03",
-      "discoveries": [
-        {
-          "name": "PrivateInverter/ComfyUI",
-          "url": "https://github.com/PrivateInverter/ComfyUI",
-          "description": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
-          "stars": 215,
-          "created_at": "2026-12-02T21:56:28Z"
-        },
-        {
-          "name": "PyModel/verdict",
-          "url": "https://github.com/PyModel/verdict",
-          "description": "macOS menu bar app that runs the Decider v1.3 decision model locally on Apple silicon and serves the Decisions API on localhost.",
-          "stars": 118,
-          "created_at": "2026-11-30T21:45:46Z"
-        },
-        {
-          "name": "minhdevtry/agy-byom",
-          "url": "https://github.com/minhdevtry/agy-byom",
-          "description": "BYOM / BYOK for Google Antigravity \u2014 add custom OpenAI-compatible & Anthropic models (OpenRouter, DeepSeek, Ollama, vLLM) to the model picker and Executor slot, side-by-side with native",
-          "stars": 112,
-          "created_at": "2026-11-29T17:45:21Z"
-        },
-        {
-          "name": "lrahimi24/applio-fp8",
-          "url": "https://github.com/lrahimi24/applio-fp8",
-          "description": "Applio, Applio Windows x64 Portable, Applio Local AI WebUI FP8 CUDA Download, Applio Fp8",
-          "stars": 110,
-          "created_at": "2026-11-30T03:42:48Z"
-        },
-        {
-          "name": "stokerreplica8211/pony-fp8-x64",
-          "url": "https://github.com/stokerreplica8211/pony-fp8-x64",
-          "description": "Pony, Pony Windows x64 Portable, Pony Local AI WebUI FP8 CUDA Download, Pony Fp8",
-          "stars": 93,
-          "created_at": "2026-11-30T07:45:29Z"
-        }
-      ],
-      "releases": [
-        {
-          "tool": "ComfyUI",
-          "repo": "Comfy-Org/ComfyUI",
-          "version": "v0.47.0",
-          "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0",
-          "notes": "Add Partner Node PR title check Preserve frontend contract evidence in CodeRabbit reviews"
-        },
-        {
-          "tool": "LM Studio",
-          "version": "1.2.4",
-          "url": "https://lmstudio.ai/changelog/bionic-v1.2.4",
-          "notes": ""
-        }
-      ]
-    },
     {
       "date": "2026-12-04",
       "discoveries": [
@@ -648,6 +599,55 @@
           "version": "1.2.6",
           "url": "https://lmstudio.ai/changelog/bionic-v1.2.6",
           "notes": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "discoveries": [
+        {
+          "name": "ThinkOffApp/tensorfold-iphone",
+          "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+          "description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
+          "stars": 154,
+          "created_at": "2026-12-08T14:10:39Z"
+        },
+        {
+          "name": "Scorp1o117/plinth",
+          "url": "https://github.com/Scorp1o117/plinth",
+          "description": "One-click local LLM inference for Windows: pick a Hugging Face model, Plinth picks the engine (llama.cpp, Strata, PolyStrata, Basalt) and serves an OpenAI-compatible API",
+          "stars": 57,
+          "created_at": "2026-12-07T02:58:57Z"
+        },
+        {
+          "name": "ThinkOffApp/tensorfold-android",
+          "url": "https://github.com/ThinkOffApp/tensorfold-android",
+          "description": "Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.",
+          "stars": 56,
+          "created_at": "2026-12-08T08:49:38Z"
+        },
+        {
+          "name": "listill/Tunesync",
+          "url": "https://github.com/listill/Tunesync",
+          "description": "Self-hosted cross-platform music & video-music sync hub across 13 platforms (Spotify, Apple, QQ, NetEase, Bilibili, YouTube, YouTube Music, Tidal, Deezer, Qobuz, Navidrome, Jellyfin, Plex) with",
+          "stars": 40,
+          "created_at": "2026-12-08T09:54:33Z"
+        },
+        {
+          "name": "cwdaniel/medvault",
+          "url": "https://github.com/cwdaniel/medvault",
+          "description": "Local, private imaging workstation for your own CT, MRI and X-ray discs: import DICOM, view in 2D and 3D, map organs and brain structures (TotalSegmentator, SynthSeg), and get plain-language AI notes",
+          "stars": 34,
+          "created_at": "2026-12-09T00:24:03Z"
+        }
+      ],
+      "releases": [
+        {
+          "tool": "ComfyUI",
+          "repo": "Comfy-Org/ComfyUI",
+          "version": "v0.48.0",
+          "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
+          "notes": "Ideogram 4.6 Spark attention on both Nvidia and AMD: use the \"Model Sparse Attention\" node."
         }
       ]
     }

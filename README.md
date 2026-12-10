@@ -95,18 +95,16 @@ New projects and tool releases from the past week, refreshed daily by the pipeli
 Essentials table above if you want the trusted beginner picks.*
 
 <!-- NEWS:START -->
-*Updated 2026-12-09*
+*Updated 2026-12-10*
 
 **🆕 New & active projects**
 - [alexsergivan/kwant](https://github.com/alexsergivan/kwant) — Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines. Open-source, self-hosted alternative to Grok Bot, Claude Duet and OpenAI dots. · ⭐ 712
 - [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python · ⭐ 657
 - [seeARMS/keystone](https://github.com/seeARMS/keystone) — A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. · ⭐ 264
 - [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect. · ⭐ 252
-- [PrivateInverter/ComfyUI](https://github.com/PrivateInverter/ComfyUI) — Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible. · ⭐ 215
+- [Boltdiaqueduct/VoiceStudio-Local](https://github.com/Boltdiaqueduct/VoiceStudio-Local) — Community fork of VoiceStudio — the fully-local, open-source ElevenLabs alternative: voice cloning, dubbing, transcription and audiobooks in 646 languages, packaged as a portable Windows app with · ⭐ 208
 
 **📦 Tool releases**
-- [ComfyUI v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0) — Add Partner Node PR title check Preserve frontend contract evidence in CodeRabbit reviews
-- [LM Studio 1.2.4](https://lmstudio.ai/changelog/bionic-v1.2.4)
 - [Ollama v0.40.21](https://github.com/ollama/ollama/releases/tag/v0.40.21) — Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available.
 - [Ollama v0.40.20](https://github.com/ollama/ollama/releases/tag/v0.40.20) — Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows.
 - [llama.cpp v1.1.1](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1) — Overview llama.cpp v1.1.1 adds Qwen4-35B-A3B, Amazon-FMR/Ergo (1.1T MoE), clef-omni, Apertus v1.5 text support and MiniCPM5 MoE, reworks the decision-model batch API into pool spans and attention
@@ -117,6 +115,7 @@ Essentials table above if you want the trusted beginner picks.*
 - [vLLM v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) — This release features 1709 commits from 571 contributors (193 new)! **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D
 - [Open WebUI v0.14.0](https://github.com/open-webui/open-webui/releases/tag/v0.14.0) — Added **Sharing with teams.** Share a project folder, model or knowledge base with a team, then pin it on the team’s overview so members can find it. When an admin enables Teams and grants creation
 - [LM Studio 1.2.6](https://lmstudio.ai/changelog/bionic-v1.2.6)
+- [ComfyUI v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) — Ideogram 4.6 Spark attention on both Nvidia and AMD: use the "Model Sparse Attention" node.
 <!-- NEWS:END -->
 
 [Full news archive →](news/)

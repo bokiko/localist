@@ -187,7 +187,11 @@
     "scorp1o117/plinth",
     "thinkoffapp/tensorfold-android",
     "listill/tunesync",
-    "cwdaniel/medvault"
+    "cwdaniel/medvault",
+    "manmay01-bug/local-llm-chat-ui",
+    "ace-music/ace-music-v1-flash",
+    "sisyphbaous-dt-project/qwen4-35b-a3b-8gb-vram-512k-146toks",
+    "sudoingx/qwen4-35b-mtp"
   ],
   "releases": {
     "ollama/ollama": [
@@ -235,7 +239,8 @@
       "v0.40.18",
       "v0.40.19",
       "v0.40.21",
-      "v0.40.20"
+      "v0.40.20",
+      "v0.40.22"
     ],
     "vllm-project/vllm": [
       "v0.25.1",
@@ -338,48 +343,6 @@
     "https://lmstudio.ai/changelog": "1.2.6"
   },
   "history": [
-    {
-      "date": "2026-12-04",
-      "discoveries": [
-        {
-          "name": "seeARMS/keystone",
-          "url": "https://github.com/seeARMS/keystone",
-          "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-          "stars": 264,
-          "created_at": "2026-12-01T19:40:17Z"
-        },
-        {
-          "name": "Boltdiaqueduct/VoiceStudio-Local",
-          "url": "https://github.com/Boltdiaqueduct/VoiceStudio-Local",
-          "description": "Community fork of VoiceStudio \u2014 the fully-local, open-source ElevenLabs alternative: voice cloning, dubbing, transcription and audiobooks in 646 languages, packaged as a portable Windows app with",
-          "stars": 208,
-          "created_at": "2026-12-04T00:16:11Z"
-        },
-        {
-          "name": "maddiedreese/shard",
-          "url": "https://github.com/maddiedreese/shard",
-          "description": "Pool compute and memory across Macs and Windows PCs over Ethernet to run bigger GGUF models locally with llama.cpp RPC.",
-          "stars": 54,
-          "created_at": "2026-12-02T02:07:34Z"
-        }
-      ],
-      "releases": [
-        {
-          "tool": "Ollama",
-          "repo": "ollama/ollama",
-          "version": "v0.40.21",
-          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
-          "notes": "Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available."
-        },
-        {
-          "tool": "Ollama",
-          "repo": "ollama/ollama",
-          "version": "v0.40.20",
-          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
-          "notes": "Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows."
-        }
-      ]
-    },
     {
       "date": "2026-12-05",
       "discoveries": [
@@ -648,6 +611,48 @@
           "version": "v0.48.0",
           "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
           "notes": "Ideogram 4.6 Spark attention on both Nvidia and AMD: use the \"Model Sparse Attention\" node."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "discoveries": [
+        {
+          "name": "MANMAY01-bug/local-llm-chat-ui",
+          "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+          "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
+          "stars": 223,
+          "created_at": "2026-12-11T19:20:08Z"
+        },
+        {
+          "name": "ACE-Music/ACE-Music-V1-Flash",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+          "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+          "stars": 222,
+          "created_at": "2026-12-11T04:21:45Z"
+        },
+        {
+          "name": "Sisyphbaous-DT-Project/qwen4-35b-a3b-8gb-vram-512k-146toks",
+          "url": "https://github.com/Sisyphbaous-DT-Project/qwen4-35b-a3b-8gb-vram-512k-146toks",
+          "description": "Qwen4-35B-A3B on 4GB-16GB+ VRAM & 32GB RAM (NVIDIA / AMD / Intel): 512K context @ 51 tok/s full-ctx & 146.4 tok/s peak (4070 Laptop 8GB bench) via K8V4 + Full Expert Arena + DFlash2 | 4G-16G+\u8de8\u5e73\u53f0",
+          "stars": 32,
+          "created_at": "2026-12-05T07:36:40Z"
+        },
+        {
+          "name": "sudoingX/qwen4-35b-mtp",
+          "url": "https://github.com/sudoingX/qwen4-35b-mtp",
+          "description": "Qwen4-35B-A3B's MTP head already ships inside the GGUF, and two llama.cpp flags turn it on: 1.45-1.71x decode in one chat and about 2x deep in the window, measured on an RTX 3090, an RTX 5090 laptop",
+          "stars": 31,
+          "created_at": "2026-12-06T11:02:31Z"
+        }
+      ],
+      "releases": [
+        {
+          "tool": "Ollama",
+          "repo": "ollama/ollama",
+          "version": "v0.40.22",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+          "notes": "Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used,"
         }
       ]
     }

@@ -191,7 +191,9 @@
     "manmay01-bug/local-llm-chat-ui",
     "ace-music/ace-music-v1-flash",
     "sisyphbaous-dt-project/qwen4-35b-a3b-8gb-vram-512k-146toks",
-    "sudoingx/qwen4-35b-mtp"
+    "sudoingx/qwen4-35b-mtp",
+    "suaviiiii/pandora-studio",
+    "itsthecsguy/makase"
   ],
   "releases": {
     "ollama/ollama": [
@@ -343,40 +345,6 @@
     "https://lmstudio.ai/changelog": "1.2.6"
   },
   "history": [
-    {
-      "date": "2026-12-05",
-      "discoveries": [
-        {
-          "name": "okimesem1983/blender-ai-mcp-addon",
-          "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-          "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python",
-          "stars": 657,
-          "created_at": "2026-12-04T15:18:15Z"
-        }
-      ],
-      "releases": [
-        {
-          "tool": "llama.cpp",
-          "repo": "ggml-org/llama.cpp",
-          "version": "v1.1.1",
-          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
-          "notes": "Overview llama.cpp v1.1.1 adds Qwen4-35B-A3B, Amazon-FMR/Ergo (1.1T MoE), clef-omni, Apertus v1.5 text support and MiniCPM5 MoE, reworks the decision-model batch API into pool spans and attention"
-        },
-        {
-          "tool": "KoboldCpp",
-          "repo": "LostRuins/koboldcpp",
-          "version": "v1.126",
-          "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126",
-          "notes": "**NEW:** Added support from upstream for various new textgen models, including [Qwen4-35B-A3B]( and Ergo and more Usually Qwen4 models are distributed in two parts. The `00001` will be the model, and"
-        },
-        {
-          "tool": "LM Studio",
-          "version": "1.2.5",
-          "url": "https://lmstudio.ai/changelog/bionic-v1.2.5",
-          "notes": ""
-        }
-      ]
-    },
     {
       "date": "2026-12-06",
       "discoveries": [
@@ -655,6 +623,26 @@
           "notes": "Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used,"
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "discoveries": [
+        {
+          "name": "Suaviiiii/PANDORA-Studio",
+          "url": "https://github.com/Suaviiiii/PANDORA-Studio",
+          "description": "PANDORA: est\u00fadio de v\u00eddeo local e gratuito. Voz, legenda e montagem rodam na sua placa de v\u00eddeo; o roteiro sai da IA que voc\u00ea j\u00e1 usa. Sem mensalidade.",
+          "stars": 68,
+          "created_at": "2026-12-08T17:12:34Z"
+        },
+        {
+          "name": "itsthecsguy/makase",
+          "url": "https://github.com/itsthecsguy/makase",
+          "description": "Type what you want changed on your Omarchy desktop. A 343 MB local model turns it into allowlisted actions.",
+          "stars": 38,
+          "created_at": "2026-12-10T02:39:44Z"
+        }
+      ],
+      "releases": []
     }
   ]
 }

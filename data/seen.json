@@ -346,55 +346,6 @@
   },
   "history": [
     {
-      "date": "2026-12-06",
-      "discoveries": [
-        {
-          "name": "Toothulcompact/Flux-Local-Ai-Portable",
-          "url": "https://github.com/Toothulcompact/Flux-Local-Ai-Portable",
-          "description": "Flux Local Ai provides a portable Windows x64 distribution with an optional overlay, configurable keys, and local settings management.",
-          "stars": 62,
-          "created_at": "2026-12-06T00:07:08Z"
-        },
-        {
-          "name": "TopDeliverer/Flux-Local-Ai-Windows",
-          "url": "https://github.com/TopDeliverer/Flux-Local-Ai-Windows",
-          "description": "Flux Local Ai is a standalone Windows x64 distribution with configurable hotkeys, an optional on-screen panel, and local profiles.",
-          "stars": 62,
-          "created_at": "2026-12-06T00:07:09Z"
-        },
-        {
-          "name": "NeoGrubStare/Hunyuan3D-2-Portable-WebUI",
-          "url": "https://github.com/NeoGrubStare/Hunyuan3D-2-Portable-WebUI",
-          "description": "Hunyuan3D 2 Webui offers a self-contained Windows x64 package with a module loader, local settings, and optional overlay controls.",
-          "stars": 62,
-          "created_at": "2026-12-06T00:04:37Z"
-        },
-        {
-          "name": "MinisterFoster/Hunyuan3D-2-WebUI-Windows",
-          "url": "https://github.com/MinisterFoster/Hunyuan3D-2-WebUI-Windows",
-          "description": "Hunyuan3D 2 Webui provides a portable Windows x64 package with local configuration, profiles, and optional hotkey and overlay support.",
-          "stars": 62,
-          "created_at": "2026-12-06T00:04:25Z"
-        },
-        {
-          "name": "Phasekruwrath/Dify-Ai-Webui-Portable",
-          "url": "https://github.com/Phasekruwrath/Dify-Ai-Webui-Portable",
-          "description": "Dify Ai Webui provides a portable Windows x64 package with local configuration, an optional overlay, and remappable hotkeys.",
-          "stars": 62,
-          "created_at": "2026-12-06T00:09:20Z"
-        }
-      ],
-      "releases": [
-        {
-          "tool": "KoboldCpp",
-          "repo": "LostRuins/koboldcpp",
-          "version": "v1.126.1",
-          "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.1",
-          "notes": "**NEW:** Added support from upstream for various new textgen models, including [Qwen4-35B-A3B]( and Ergo and more Usually Qwen4 models are distributed in two parts. The `00001` will be the model, and"
-        }
-      ]
-    },
-    {
       "date": "2026-12-07",
       "discoveries": [
         {

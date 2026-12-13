@@ -95,7 +95,7 @@ New projects and tool releases from the past week, refreshed daily by the pipeli
 Essentials table above if you want the trusted beginner picks.*
 
 <!-- NEWS:START -->
-*Updated 2026-12-12*
+*Updated 2026-12-13*
 
 **🆕 New & active projects**
 - [alexsergivan/kwant](https://github.com/alexsergivan/kwant) — Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines. Open-source, self-hosted alternative to Grok Bot, Claude Duet and OpenAI dots. · ⭐ 712
@@ -105,7 +105,6 @@ Essentials table above if you want the trusted beginner picks.*
 - [ThinkOffApp/tensorfold-iphone](https://github.com/ThinkOffApp/tensorfold-iphone) — TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0. · ⭐ 154
 
 **📦 Tool releases**
-- [KoboldCpp v1.126.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.1) — **NEW:** Added support from upstream for various new textgen models, including [Qwen4-35B-A3B]( and Ergo and more Usually Qwen4 models are distributed in two parts. The `00001` will be the model, and
 - [KoboldCpp v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2) — **NEW:** Added support from upstream for various new textgen models, including [Qwen4-35B-A3B]( and Ergo and more Usually Qwen4 models are distributed in two parts. The `00001` will be the model, and
 - [vLLM v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) — This release features 1709 commits from 571 contributors (193 new)! **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D
 - [Open WebUI v0.14.0](https://github.com/open-webui/open-webui/releases/tag/v0.14.0) — Added **Sharing with teams.** Share a project folder, model or knowledge base with a team, then pin it on the team’s overview so members can find it. When an admin enables Teams and grants creation

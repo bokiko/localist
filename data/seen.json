@@ -193,7 +193,11 @@
     "sisyphbaous-dt-project/qwen4-35b-a3b-8gb-vram-512k-146toks",
     "sudoingx/qwen4-35b-mtp",
     "suaviiiii/pandora-studio",
-    "itsthecsguy/makase"
+    "itsthecsguy/makase",
+    "corpdock-ai/corpdock",
+    "off-grid-ai/qwen4-phone",
+    "zach0028/oxil",
+    "workaipvlinh-byte/qwen4-35b-a3b-desktop-ui"
   ],
   "releases": {
     "ollama/ollama": [
@@ -345,55 +349,6 @@
     "https://lmstudio.ai/changelog": "1.2.6"
   },
   "history": [
-    {
-      "date": "2026-12-07",
-      "discoveries": [
-        {
-          "name": "alexsergivan/kwant",
-          "url": "https://github.com/alexsergivan/kwant",
-          "description": "Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines. Open-source, self-hosted alternative to Grok Bot, Claude Duet and OpenAI dots.",
-          "stars": 712,
-          "created_at": "2026-10-22T18:41:24Z"
-        },
-        {
-          "name": "liebridunin1973/meshmuse",
-          "url": "https://github.com/liebridunin1973/meshmuse",
-          "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-          "stars": 252,
-          "created_at": "2026-12-07T01:16:07Z"
-        },
-        {
-          "name": "wiseaser/qwen4-35b-on-8gb-vram-80toks",
-          "url": "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks",
-          "description": "Qwen4-35B-A3B (UD-IQ4_XS) on a single RTX 3060 8GB + 32GB RAM with the Strata 0.1.74 engine: 87 tok/s peak decode, ~70 tok/s daily, 1483 tok/s prefill. Measured config and data.",
-          "stars": 149,
-          "created_at": "2026-12-05T18:08:48Z"
-        },
-        {
-          "name": "TileAreaNurture/Flux-Local-Ai",
-          "url": "https://github.com/TileAreaNurture/Flux-Local-Ai",
-          "description": "Flux Local Ai is a portable Windows x64 package with an optional overlay, remappable hotkeys, and local configuration profiles.",
-          "stars": 112,
-          "created_at": "2026-12-06T00:07:03Z"
-        },
-        {
-          "name": "RoninJournal/Dify-Ai-Webui-x64",
-          "url": "https://github.com/RoninJournal/Dify-Ai-Webui-x64",
-          "description": "Dify Ai Webui offers a portable x64 Windows distribution with local profiles, startup component loading, and optional hotkeys.",
-          "stars": 112,
-          "created_at": "2026-12-06T00:09:38Z"
-        }
-      ],
-      "releases": [
-        {
-          "tool": "KoboldCpp",
-          "repo": "LostRuins/koboldcpp",
-          "version": "v1.126.2",
-          "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2",
-          "notes": "**NEW:** Added support from upstream for various new textgen models, including [Qwen4-35B-A3B]( and Ergo and more Usually Qwen4 models are distributed in two parts. The `00001` will be the model, and"
-        }
-      ]
-    },
     {
       "date": "2026-12-08",
       "discoveries": [
@@ -591,6 +546,40 @@
           "description": "Type what you want changed on your Omarchy desktop. A 343 MB local model turns it into allowlisted actions.",
           "stars": 38,
           "created_at": "2026-12-10T02:39:44Z"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "date": "2026-12-14",
+      "discoveries": [
+        {
+          "name": "corpdock-ai/corpdock",
+          "url": "https://github.com/corpdock-ai/corpdock",
+          "description": "CorpDock (\u4f01\u575e) \u2014 \u9762\u5411\u4e2d\u5c0f\u4f01\u4e1a\u7684\u8f7b\u91cf\u5f00\u6e90\u4f01\u4e1a\u7ea7 AI Agent \u5de5\u4f5c\u53f0\uff5c2C4G \u5355\u673a Docker 3\u5206\u949f\u90e8\u7f72 \u00b7 \u98de\u4e66/\u9489\u9489/\u4f01\u5fae\u4e09\u7aef\u878d\u5408 \u00b7 \u591a\u6a21\u578b/Ollama \u00b7 79% KV\u7f13\u5b58 \u00b7 10\u63a5\u53e3\u53ef\u63d2\u62d4 \u00b7 \u901a\u7528HITL\u5ba1\u6279 | Self-Hosted Enterprise AI Agent",
+          "stars": 145,
+          "created_at": "2026-12-09T11:25:47Z"
+        },
+        {
+          "name": "off-grid-ai/qwen4-phone",
+          "url": "https://github.com/off-grid-ai/qwen4-phone",
+          "description": "Turn the old Android phone in your drawer into your own private AI. Your coding agent sets up Qwen4-35B on it for you, and you can use it from anywhere. About 12 tokens a second on code on a 2020",
+          "stars": 42,
+          "created_at": "2026-12-13T07:54:08Z"
+        },
+        {
+          "name": "zach0028/oxil",
+          "url": "https://github.com/zach0028/oxil",
+          "description": "Low-level Rust and custom Metal LLM/VLM inference engine for Apple Silicon.",
+          "stars": 41,
+          "created_at": "2026-12-12T19:01:30Z"
+        },
+        {
+          "name": "workaipvlinh-byte/qwen4-35b-a3b-desktop-ui",
+          "url": "https://github.com/workaipvlinh-byte/qwen4-35b-a3b-desktop-ui",
+          "description": "Unofficial desktop UI for Qwen4-35B-A3B on Windows: runs the model locally through llama.cpp, with long-term memory, auto-compaction, file attachments, Word/PDF export and password-protected remote",
+          "stars": 31,
+          "created_at": "2026-12-10T14:49:03Z"
         }
       ],
       "releases": []

@@ -95,21 +95,19 @@ New projects and tool releases from the past week, refreshed daily by the pipeli
 Essentials table above if you want the trusted beginner picks.*
 
 <!-- NEWS:START -->
-*Updated 2026-12-14*
+*Updated 2026-12-16*
 
 **🆕 New & active projects**
+- [saadkamal/opensky](https://github.com/saadkamal/opensky) — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. · ⭐ 892
+- [icodehq/icode-dive](https://github.com/icodehq/icode-dive) — Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runtime (early development). · ⭐ 332
 - [MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui) — Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys. · ⭐ 223
 - [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. · ⭐ 222
-- [ThinkOffApp/tensorfold-iphone](https://github.com/ThinkOffApp/tensorfold-iphone) — TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0. · ⭐ 154
-- [corpdock-ai/corpdock](https://github.com/corpdock-ai/corpdock) — CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted Enterprise AI Agent · ⭐ 145
-- [Nexustrerouse/Hunyuan3D-2-WebUI-Portable](https://github.com/Nexustrerouse/Hunyuan3D-2-WebUI-Portable) — Hunyuan3D 2 Webui packages a local AI web UI for Windows x64 with portable settings, profiles, and remappable hotkeys. · ⭐ 81
+- [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) — The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each · ⭐ 187
 
 **📦 Tool releases**
-- [vLLM v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) — This release features 1709 commits from 571 contributors (193 new)! **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D
-- [Open WebUI v0.14.0](https://github.com/open-webui/open-webui/releases/tag/v0.14.0) — Added **Sharing with teams.** Share a project folder, model or knowledge base with a team, then pin it on the team’s overview so members can find it. When an admin enables Teams and grants creation
-- [LM Studio 1.2.6](https://lmstudio.ai/changelog/bionic-v1.2.6)
 - [ComfyUI v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) — Ideogram 4.6 Spark attention on both Nvidia and AMD: use the "Model Sparse Attention" node.
 - [Ollama v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22) — Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used,
+- [ComfyUI v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) — ACE Music V1 Flash Seemless Tiling nodes that work on many modern models to generate seemless textures. Use the "Seemless Tiling" and "Seemless Tiling (VAE)" nodes. Supported model families: Flux,
 <!-- NEWS:END -->
 
 [Full news archive →](news/)

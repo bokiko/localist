@@ -202,7 +202,9 @@
     "codewithnitish01/openultron",
     "icodehq/icode-dive",
     "eschatialabs/localdive",
-    "lymvista/deskdive"
+    "lymvista/deskdive",
+    "pibotspace/pibot",
+    "masis-ai/masis-dub"
   ],
   "releases": {
     "ollama/ollama": [
@@ -348,7 +350,8 @@
       "v0.6.0",
       "v1.0.0",
       "v1.1.0",
-      "v1.1.1"
+      "v1.1.1",
+      "v1.2.0"
     ]
   },
   "changelog_pages": {
@@ -546,6 +549,34 @@
           "version": "v0.49.0",
           "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0",
           "notes": "ACE Music V1 Flash Seemless Tiling nodes that work on many modern models to generate seemless textures. Use the \"Seemless Tiling\" and \"Seemless Tiling (VAE)\" nodes. Supported model families: Flux,"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "discoveries": [
+        {
+          "name": "pibotspace/PiBot",
+          "url": "https://github.com/pibotspace/PiBot",
+          "description": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots,",
+          "stars": 993,
+          "created_at": "2026-11-21T06:54:24Z"
+        },
+        {
+          "name": "masis-ai/masis-dub",
+          "url": "https://github.com/masis-ai/masis-dub",
+          "description": "Open-source AI video dubbing: translate any video into 600+ languages in the original voices. Runs locally, with Claude, OpenAI or local LLMs.",
+          "stars": 36,
+          "created_at": "2026-12-12T18:57:48Z"
+        }
+      ],
+      "releases": [
+        {
+          "tool": "llama.cpp",
+          "repo": "ggml-org/llama.cpp",
+          "version": "v1.2.0",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+          "notes": "Overview llama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0, NVIDIA Nemotron 3.5 Decision 8B BF16 and DSpark drafts for Spark 2.5, renames Kolibri to Bienenelfe, and extends the MoE cache with"
         }
       ]
     }

@@ -204,7 +204,9 @@
     "eschatialabs/localdive",
     "lymvista/deskdive",
     "pibotspace/pibot",
-    "masis-ai/masis-dub"
+    "masis-ai/masis-dub",
+    "ratneshjha/local-director",
+    "yazinsai/localgpt"
   ],
   "releases": {
     "ollama/ollama": [
@@ -253,7 +255,8 @@
       "v0.40.19",
       "v0.40.21",
       "v0.40.20",
-      "v0.40.22"
+      "v0.40.22",
+      "v0.40.23"
     ],
     "vllm-project/vllm": [
       "v0.25.1",
@@ -340,7 +343,8 @@
       "v0.13.3",
       "v0.13.4",
       "v0.13.5",
-      "v0.14.0"
+      "v0.14.0",
+      "v0.14.1"
     ],
     "ggml-org/llama.cpp": [
       "v0.2.0",
@@ -358,55 +362,6 @@
     "https://lmstudio.ai/changelog": "1.2.6"
   },
   "history": [
-    {
-      "date": "2026-12-10",
-      "discoveries": [
-        {
-          "name": "ThinkOffApp/tensorfold-iphone",
-          "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
-          "description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
-          "stars": 154,
-          "created_at": "2026-12-08T14:10:39Z"
-        },
-        {
-          "name": "Scorp1o117/plinth",
-          "url": "https://github.com/Scorp1o117/plinth",
-          "description": "One-click local LLM inference for Windows: pick a Hugging Face model, Plinth picks the engine (llama.cpp, Strata, PolyStrata, Basalt) and serves an OpenAI-compatible API",
-          "stars": 57,
-          "created_at": "2026-12-07T02:58:57Z"
-        },
-        {
-          "name": "ThinkOffApp/tensorfold-android",
-          "url": "https://github.com/ThinkOffApp/tensorfold-android",
-          "description": "Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.",
-          "stars": 56,
-          "created_at": "2026-12-08T08:49:38Z"
-        },
-        {
-          "name": "listill/Tunesync",
-          "url": "https://github.com/listill/Tunesync",
-          "description": "Self-hosted cross-platform music & video-music sync hub across 13 platforms (Spotify, Apple, QQ, NetEase, Bilibili, YouTube, YouTube Music, Tidal, Deezer, Qobuz, Navidrome, Jellyfin, Plex) with",
-          "stars": 40,
-          "created_at": "2026-12-08T09:54:33Z"
-        },
-        {
-          "name": "cwdaniel/medvault",
-          "url": "https://github.com/cwdaniel/medvault",
-          "description": "Local, private imaging workstation for your own CT, MRI and X-ray discs: import DICOM, view in 2D and 3D, map organs and brain structures (TotalSegmentator, SynthSeg), and get plain-language AI notes",
-          "stars": 34,
-          "created_at": "2026-12-09T00:24:03Z"
-        }
-      ],
-      "releases": [
-        {
-          "tool": "ComfyUI",
-          "repo": "Comfy-Org/ComfyUI",
-          "version": "v0.48.0",
-          "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
-          "notes": "Ideogram 4.6 Spark attention on both Nvidia and AMD: use the \"Model Sparse Attention\" node."
-        }
-      ]
-    },
     {
       "date": "2026-12-11",
       "discoveries": [
@@ -577,6 +532,41 @@
           "version": "v1.2.0",
           "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
           "notes": "Overview llama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0, NVIDIA Nemotron 3.5 Decision 8B BF16 and DSpark drafts for Spark 2.5, renames Kolibri to Bienenelfe, and extends the MoE cache with"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "discoveries": [
+        {
+          "name": "ratneshjha/local-director",
+          "url": "https://github.com/ratneshjha/local-director",
+          "description": "Turn a story into a storyboard, stills and AI video clips with ComfyUI and a local LLM",
+          "stars": 60,
+          "created_at": "2026-12-15T04:06:28Z"
+        },
+        {
+          "name": "yazinsai/localgpt",
+          "url": "https://github.com/yazinsai/localgpt",
+          "description": "Chat with your own LLM on iOS and Android. Run Ollama, llama.cpp, LM Studio or vLLM on your computer and connect by QR code or server URL.",
+          "stars": 44,
+          "created_at": "2026-12-15T05:25:36Z"
+        }
+      ],
+      "releases": [
+        {
+          "tool": "Ollama",
+          "repo": "ollama/ollama",
+          "version": "v0.40.23",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+          "notes": "Nemotron 3.5 Decision 8B NVIDIA's [nemotron-3.5-decision]( is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and"
+        },
+        {
+          "tool": "Open WebUI",
+          "repo": "open-webui/open-webui",
+          "version": "v0.14.1",
+          "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.1",
+          "notes": "Added **Saved artifacts.** Ask the assistant to build an interactive page, or choose 'Save' on an HTML preview to keep it in Library > Artifacts. You can attach it to another chat or restore an"
         }
       ]
     }

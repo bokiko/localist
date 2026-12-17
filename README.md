@@ -95,7 +95,7 @@ New projects and tool releases from the past week, refreshed daily by the pipeli
 Essentials table above if you want the trusted beginner picks.*
 
 <!-- NEWS:START -->
-*Updated 2026-12-16*
+*Updated 2026-12-17*
 
 **🆕 New & active projects**
 - [pibotspace/PiBot](https://github.com/pibotspace/PiBot) — Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, · ⭐ 993
@@ -105,10 +105,11 @@ Essentials table above if you want the trusted beginner picks.*
 - [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. · ⭐ 222
 
 **📦 Tool releases**
-- [ComfyUI v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) — Ideogram 4.6 Spark attention on both Nvidia and AMD: use the "Model Sparse Attention" node.
 - [Ollama v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22) — Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used,
 - [ComfyUI v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) — ACE Music V1 Flash Seemless Tiling nodes that work on many modern models to generate seemless textures. Use the "Seemless Tiling" and "Seemless Tiling (VAE)" nodes. Supported model families: Flux,
 - [llama.cpp v1.2.0](https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0) — Overview llama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0, NVIDIA Nemotron 3.5 Decision 8B BF16 and DSpark drafts for Spark 2.5, renames Kolibri to Bienenelfe, and extends the MoE cache with
+- [Ollama v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23) — Nemotron 3.5 Decision 8B NVIDIA's [nemotron-3.5-decision]( is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and
+- [Open WebUI v0.14.1](https://github.com/open-webui/open-webui/releases/tag/v0.14.1) — Added **Saved artifacts.** Ask the assistant to build an interactive page, or choose 'Save' on an HTML preview to keep it in Library > Artifacts. You can attach it to another chat or restore an
 <!-- NEWS:END -->
 
 [Full news archive →](news/)

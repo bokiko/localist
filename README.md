@@ -95,21 +95,22 @@ New projects and tool releases from the past week, refreshed daily by the pipeli
 Essentials table above if you want the trusted beginner picks.*
 
 <!-- NEWS:START -->
-*Updated 2026-12-17*
+*Updated 2026-12-18*
 
 **🆕 New & active projects**
 - [pibotspace/PiBot](https://github.com/pibotspace/PiBot) — Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, · ⭐ 993
 - [saadkamal/opensky](https://github.com/saadkamal/opensky) — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. · ⭐ 892
+- [web-casa/divemakeup](https://github.com/web-casa/divemakeup) — Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & · ⭐ 415
 - [icodehq/icode-dive](https://github.com/icodehq/icode-dive) — Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runtime (early development). · ⭐ 332
-- [MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui) — Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys. · ⭐ 223
-- [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. · ⭐ 222
+- [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) — The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each · ⭐ 187
 
 **📦 Tool releases**
-- [Ollama v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22) — Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used,
 - [ComfyUI v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) — ACE Music V1 Flash Seemless Tiling nodes that work on many modern models to generate seemless textures. Use the "Seemless Tiling" and "Seemless Tiling (VAE)" nodes. Supported model families: Flux,
 - [llama.cpp v1.2.0](https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0) — Overview llama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0, NVIDIA Nemotron 3.5 Decision 8B BF16 and DSpark drafts for Spark 2.5, renames Kolibri to Bienenelfe, and extends the MoE cache with
 - [Ollama v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23) — Nemotron 3.5 Decision 8B NVIDIA's [nemotron-3.5-decision]( is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and
 - [Open WebUI v0.14.1](https://github.com/open-webui/open-webui/releases/tag/v0.14.1) — Added **Saved artifacts.** Ask the assistant to build an interactive page, or choose 'Save' on an HTML preview to keep it in Library > Artifacts. You can attach it to another chat or restore an
+- [Ollama v0.40.24](https://github.com/ollama/ollama/releases/tag/v0.40.24) — MolmoWeb2 Ai2's [molmoweb2]( is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.
+- [Open WebUI v0.14.2](https://github.com/open-webui/open-webui/releases/tag/v0.14.2) — Added **Folders connected to machines.** When you open a folder with a machine and no preset model, you can start typing while Open WebUI looks for coding agents. In a test where that lookup took 2.5
 <!-- NEWS:END -->
 
 [Full news archive →](news/)

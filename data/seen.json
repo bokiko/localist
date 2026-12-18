@@ -206,7 +206,12 @@
     "pibotspace/pibot",
     "masis-ai/masis-dub",
     "ratneshjha/local-director",
-    "yazinsai/localgpt"
+    "yazinsai/localgpt",
+    "web-casa/divemakeup",
+    "ritonchain/awesome-free-private-ai",
+    "elreco/opendive",
+    "ullrai/openskydive",
+    "ariftahab/path-of-assistant"
   ],
   "releases": {
     "ollama/ollama": [
@@ -256,7 +261,8 @@
       "v0.40.21",
       "v0.40.20",
       "v0.40.22",
-      "v0.40.23"
+      "v0.40.23",
+      "v0.40.24"
     ],
     "vllm-project/vllm": [
       "v0.25.1",
@@ -344,7 +350,8 @@
       "v0.13.4",
       "v0.13.5",
       "v0.14.0",
-      "v0.14.1"
+      "v0.14.1",
+      "v0.14.2"
     ],
     "ggml-org/llama.cpp": [
       "v0.2.0",
@@ -362,48 +369,6 @@
     "https://lmstudio.ai/changelog": "1.2.6"
   },
   "history": [
-    {
-      "date": "2026-12-11",
-      "discoveries": [
-        {
-          "name": "MANMAY01-bug/local-llm-chat-ui",
-          "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
-          "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
-          "stars": 223,
-          "created_at": "2026-12-11T19:20:08Z"
-        },
-        {
-          "name": "ACE-Music/ACE-Music-V1-Flash",
-          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-          "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-          "stars": 222,
-          "created_at": "2026-12-11T04:21:45Z"
-        },
-        {
-          "name": "Sisyphbaous-DT-Project/qwen4-35b-a3b-8gb-vram-512k-146toks",
-          "url": "https://github.com/Sisyphbaous-DT-Project/qwen4-35b-a3b-8gb-vram-512k-146toks",
-          "description": "Qwen4-35B-A3B on 4GB-16GB+ VRAM & 32GB RAM (NVIDIA / AMD / Intel): 512K context @ 51 tok/s full-ctx & 146.4 tok/s peak (4070 Laptop 8GB bench) via K8V4 + Full Expert Arena + DFlash2 | 4G-16G+\u8de8\u5e73\u53f0",
-          "stars": 32,
-          "created_at": "2026-12-05T07:36:40Z"
-        },
-        {
-          "name": "sudoingX/qwen4-35b-mtp",
-          "url": "https://github.com/sudoingX/qwen4-35b-mtp",
-          "description": "Qwen4-35B-A3B's MTP head already ships inside the GGUF, and two llama.cpp flags turn it on: 1.45-1.71x decode in one chat and about 2x deep in the window, measured on an RTX 3090, an RTX 5090 laptop",
-          "stars": 31,
-          "created_at": "2026-12-06T11:02:31Z"
-        }
-      ],
-      "releases": [
-        {
-          "tool": "Ollama",
-          "repo": "ollama/ollama",
-          "version": "v0.40.22",
-          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-          "notes": "Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used,"
-        }
-      ]
-    },
     {
       "date": "2026-12-12",
       "discoveries": [
@@ -567,6 +532,62 @@
           "version": "v0.14.1",
           "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.1",
           "notes": "Added **Saved artifacts.** Ask the assistant to build an interactive page, or choose 'Save' on an HTML preview to keep it in Library > Artifacts. You can attach it to another chat or restore an"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "discoveries": [
+        {
+          "name": "web-casa/divemakeup",
+          "url": "https://github.com/web-casa/divemakeup",
+          "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) &",
+          "stars": 415,
+          "created_at": "2026-12-17T04:27:51Z"
+        },
+        {
+          "name": "RitOnchain/awesome-free-private-ai",
+          "url": "https://github.com/RitOnchain/awesome-free-private-ai",
+          "description": "The 54 GB Qwen 3.8 27B AI now fits in 6 GB. Run it free on your laptop and chat with it from your phone. Private, offline, step-by-step guide for Windows, Mac, Linux & Phone.",
+          "stars": 65,
+          "created_at": "2026-12-17T06:54:38Z"
+        },
+        {
+          "name": "elreco/opendive",
+          "url": "https://github.com/elreco/opendive",
+          "description": "Open-source alternative to OpenAI Skydive for Windows, macOS and Linux. Control apps by voice or text with ChatGPT, Gemini Live or offline Ollama and Whisper.",
+          "stars": 61,
+          "created_at": "2026-12-16T11:29:10Z"
+        },
+        {
+          "name": "UllrAI/OpenSkydive",
+          "url": "https://github.com/UllrAI/OpenSkydive",
+          "description": "\ud83d\udd25 An open-source alternative to OpenAI Skydive for macOS, built with SwiftUI and AppKit. Use on-device speech or text for screen guidance and interruptible actions with OpenRouter.",
+          "stars": 51,
+          "created_at": "2026-12-15T07:05:11Z"
+        },
+        {
+          "name": "ariftahab/path-of-assistant",
+          "url": "https://github.com/ariftahab/path-of-assistant",
+          "description": "Path of Assistant \u2014 Open-source, local-first Path of Exile 2 (PoE 2) AI build guide workspace, Path of Building 2 (PoB2) companion & interactive 5,422-node passive tree.",
+          "stars": 50,
+          "created_at": "2026-12-13T14:39:50Z"
+        }
+      ],
+      "releases": [
+        {
+          "tool": "Ollama",
+          "repo": "ollama/ollama",
+          "version": "v0.40.24",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+          "notes": "MolmoWeb2 Ai2's [molmoweb2]( is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots."
+        },
+        {
+          "tool": "Open WebUI",
+          "repo": "open-webui/open-webui",
+          "version": "v0.14.2",
+          "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.2",
+          "notes": "Added **Folders connected to machines.** When you open a folder with a machine and no preset model, you can start typing while Open WebUI looks for coding agents. In a test where that lookup took 2.5"
         }
       ]
     }

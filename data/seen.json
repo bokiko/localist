@@ -214,7 +214,9 @@
     "ariftahab/path-of-assistant",
     "ebony-vinyl/dsh-our-free-model",
     "jesdga95/basalt",
-    "ehu66666y/gamecue-ai"
+    "ehu66666y/gamecue-ai",
+    "ethanplusai/tempu",
+    "ferdousmikdad/mikuda"
   ],
   "releases": {
     "ollama/ollama": [
@@ -265,7 +267,8 @@
       "v0.40.20",
       "v0.40.22",
       "v0.40.23",
-      "v0.40.24"
+      "v0.40.24",
+      "v0.40.25"
     ],
     "vllm-project/vllm": [
       "v0.25.1",
@@ -370,7 +373,7 @@
     ]
   },
   "changelog_pages": {
-    "https://lmstudio.ai/changelog": "1.2.6"
+    "https://lmstudio.ai/changelog": "1.2.7"
   },
   "history": [
     {
@@ -607,6 +610,40 @@
           "version": "v0.14.3",
           "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.3",
           "notes": "Added **Chat controls.** When the machine and working directory labels don\u2019t fit beside the message box, you can find both controls in the \u201c+\u201d menu. Choosing a setting under Tool Permissions returns"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "discoveries": [
+        {
+          "name": "ethanplusai/tempu",
+          "url": "https://github.com/ethanplusai/tempu",
+          "description": "Open-source DAW for macOS. Hum a melody, play MIDI, and build editable multitrack songs with Codex, Claude Code, or local AI via Ollama.",
+          "stars": 109,
+          "created_at": "2026-12-16T00:09:17Z"
+        },
+        {
+          "name": "ferdousmikdad/Mikuda",
+          "url": "https://github.com/ferdousmikdad/Mikuda",
+          "description": "Free, open-source OpenAI Skydive alternative for Windows: a desktop voice assistant that clicks and types for you. Works with Claude, Codex (ChatGPT plan), Gemini or a local model. Written in Rust.",
+          "stars": 48,
+          "created_at": "2026-12-17T17:55:02Z"
+        }
+      ],
+      "releases": [
+        {
+          "tool": "Ollama",
+          "repo": "ollama/ollama",
+          "version": "v0.40.25",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+          "notes": "mlxrunner: draft the next block behind a lone verification mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import"
+        },
+        {
+          "tool": "LM Studio",
+          "version": "1.2.7",
+          "url": "https://lmstudio.ai/changelog/bionic-v1.2.7",
+          "notes": ""
         }
       ]
     }

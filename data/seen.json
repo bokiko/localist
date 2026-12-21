@@ -216,7 +216,11 @@
     "jesdga95/basalt",
     "ehu66666y/gamecue-ai",
     "ethanplusai/tempu",
-    "ferdousmikdad/mikuda"
+    "ferdousmikdad/mikuda",
+    "xhtoken/spark-ace-harness",
+    "ratneshjha/clapboard",
+    "woody20100715-collab/agenthub",
+    "overment/homelab"
   ],
   "releases": {
     "ollama/ollama": [
@@ -302,7 +306,8 @@
       "v1.125.1",
       "v1.126",
       "v1.126.1",
-      "v1.126.2"
+      "v1.126.2",
+      "v1.127"
     ],
     "Comfy-Org/ComfyUI": [
       "v0.28.0",
@@ -376,40 +381,6 @@
     "https://lmstudio.ai/changelog": "1.2.7"
   },
   "history": [
-    {
-      "date": "2026-12-14",
-      "discoveries": [
-        {
-          "name": "corpdock-ai/corpdock",
-          "url": "https://github.com/corpdock-ai/corpdock",
-          "description": "CorpDock (\u4f01\u575e) \u2014 \u9762\u5411\u4e2d\u5c0f\u4f01\u4e1a\u7684\u8f7b\u91cf\u5f00\u6e90\u4f01\u4e1a\u7ea7 AI Agent \u5de5\u4f5c\u53f0\uff5c2C4G \u5355\u673a Docker 3\u5206\u949f\u90e8\u7f72 \u00b7 \u98de\u4e66/\u9489\u9489/\u4f01\u5fae\u4e09\u7aef\u878d\u5408 \u00b7 \u591a\u6a21\u578b/Ollama \u00b7 79% KV\u7f13\u5b58 \u00b7 10\u63a5\u53e3\u53ef\u63d2\u62d4 \u00b7 \u901a\u7528HITL\u5ba1\u6279 | Self-Hosted Enterprise AI Agent",
-          "stars": 145,
-          "created_at": "2026-12-09T11:25:47Z"
-        },
-        {
-          "name": "off-grid-ai/qwen4-phone",
-          "url": "https://github.com/off-grid-ai/qwen4-phone",
-          "description": "Turn the old Android phone in your drawer into your own private AI. Your coding agent sets up Qwen4-35B on it for you, and you can use it from anywhere. About 12 tokens a second on code on a 2020",
-          "stars": 42,
-          "created_at": "2026-12-13T07:54:08Z"
-        },
-        {
-          "name": "zach0028/oxil",
-          "url": "https://github.com/zach0028/oxil",
-          "description": "Low-level Rust and custom Metal LLM/VLM inference engine for Apple Silicon.",
-          "stars": 41,
-          "created_at": "2026-12-12T19:01:30Z"
-        },
-        {
-          "name": "workaipvlinh-byte/qwen4-35b-a3b-desktop-ui",
-          "url": "https://github.com/workaipvlinh-byte/qwen4-35b-a3b-desktop-ui",
-          "description": "Unofficial desktop UI for Qwen4-35B-A3B on Windows: runs the model locally through llama.cpp, with long-term memory, auto-compaction, file attachments, Word/PDF export and password-protected remote",
-          "stars": 31,
-          "created_at": "2026-12-10T14:49:03Z"
-        }
-      ],
-      "releases": []
-    },
     {
       "date": "2026-12-16",
       "discoveries": [
@@ -644,6 +615,48 @@
           "version": "1.2.7",
           "url": "https://lmstudio.ai/changelog/bionic-v1.2.7",
           "notes": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "discoveries": [
+        {
+          "name": "XHToken/spark-ace-harness",
+          "url": "https://github.com/XHToken/spark-ace-harness",
+          "description": "Edge models need edge-native agent harnesses \u2014 SparkACEHarness for 1.7B local models: decode guardrails, declarative skills, on-device redaction & OfficeBench.",
+          "stars": 118,
+          "created_at": "2026-12-17T06:21:21Z"
+        },
+        {
+          "name": "ratneshjha/Clapboard",
+          "url": "https://github.com/ratneshjha/Clapboard",
+          "description": "Turn a story into a storyboard, stills and AI video clips with ComfyUI and a local LLM",
+          "stars": 75,
+          "created_at": "2026-12-15T04:06:28Z"
+        },
+        {
+          "name": "woody20100715-collab/agentHub",
+          "url": "https://github.com/woody20100715-collab/agentHub",
+          "description": "Windows \u00b7 Coordinate local AI clients \u00b7 \u672c\u5730 AI \u5ba2\u6237\u7aef\u534f\u4f5c\u4e2d\u67a2 \u00b7 \u672c\u6a5f AI \u7528\u6236\u7aef\u5354\u4f5c\u4e2d\u5fc3 \u00b7 \u30ed\u30fc\u30ab\u30eb AI \u30af\u30e9\u30a4\u30a2\u30f3\u30c8\u306e\u9023\u643a \u00b7 \ub85c\uceec AI \ud074\ub77c\uc774\uc5b8\ud2b8 \ud611\uc5c5 \u00b7 QQ \u7fa4 1132226438",
+          "stars": 70,
+          "created_at": "2026-12-20T08:12:09Z"
+        },
+        {
+          "name": "overment/homelab",
+          "url": "https://github.com/overment/homelab",
+          "description": "nix-darwin Mac worker setup for Limen, plus standalone media, OCR, local AI, and desktop tools. Personal snapshot with one fictitious Mac.",
+          "stars": 48,
+          "created_at": "2026-12-19T22:03:33Z"
+        }
+      ],
+      "releases": [
+        {
+          "tool": "KoboldCpp",
+          "repo": "LostRuins/koboldcpp",
+          "version": "v1.127",
+          "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.127",
+          "notes": "**NEW:** Added support from upstream for various new textgen models, including [Muse Glimmer 1.5 30B]( and [Mistral NemoChonk Nano 95BA7B]( **NEW:** Added optional `.srt` transcription option"
         }
       ]
     }

@@ -95,7 +95,7 @@ New projects and tool releases from the past week, refreshed daily by the pipeli
 Essentials table above if you want the trusted beginner picks.*
 
 <!-- NEWS:START -->
-*Updated 2026-12-20*
+*Updated 2026-12-21*
 
 **🆕 New & active projects**
 - [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) — Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务、Windows/macOS 桌面端、扩展市场与本地工坊，统一 OpenAI 兼容接口、多账号池、智能路由、用量统计和自更新。Local AI gateway for DeepSeek Harness, standalone · ⭐ 99807
@@ -114,6 +114,7 @@ Essentials table above if you want the trusted beginner picks.*
 - [Open WebUI v0.14.3](https://github.com/open-webui/open-webui/releases/tag/v0.14.3) — Added **Chat controls.** When the machine and working directory labels don’t fit beside the message box, you can find both controls in the “+” menu. Choosing a setting under Tool Permissions returns
 - [Ollama v0.40.25](https://github.com/ollama/ollama/releases/tag/v0.40.25) — mlxrunner: draft the next block behind a lone verification mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import
 - [LM Studio 1.2.7](https://lmstudio.ai/changelog/bionic-v1.2.7)
+- [KoboldCpp v1.127](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127) — **NEW:** Added support from upstream for various new textgen models, including [Muse Glimmer 1.5 30B]( and [Mistral NemoChonk Nano 95BA7B]( **NEW:** Added optional `.srt` transcription option
 <!-- NEWS:END -->
 
 [Full news archive →](news/)

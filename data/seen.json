@@ -224,7 +224,8 @@
     "ipads-sai/mobiinfer-android",
     "shreyvaughn/osmodive",
     "limbo0x01/osm",
-    "alicearchivex/causalelastic-750b"
+    "alicearchivex/causalelastic-750b",
+    "youpi0214/local-llm-lab"
   ],
   "releases": {
     "ollama/ollama": [
@@ -382,86 +383,9 @@
     ]
   },
   "changelog_pages": {
-    "https://lmstudio.ai/changelog": "1.2.7"
+    "https://lmstudio.ai/changelog": "1.2.8"
   },
   "history": [
-    {
-      "date": "2026-12-16",
-      "discoveries": [
-        {
-          "name": "saadkamal/opensky",
-          "url": "https://github.com/saadkamal/opensky",
-          "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-          "stars": 892,
-          "created_at": "2026-12-14T22:23:08Z"
-        },
-        {
-          "name": "codeWithNitish01/OpenUltron",
-          "url": "https://github.com/codeWithNitish01/OpenUltron",
-          "description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter",
-          "stars": 575,
-          "created_at": "2026-11-28T06:10:41Z"
-        },
-        {
-          "name": "icodehq/icode-dive",
-          "url": "https://github.com/icodehq/icode-dive",
-          "description": "Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runtime (early development).",
-          "stars": 332,
-          "created_at": "2026-12-15T07:17:07Z"
-        },
-        {
-          "name": "EschatiaLabs/localdive",
-          "url": "https://github.com/EschatiaLabs/localdive",
-          "description": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each",
-          "stars": 187,
-          "created_at": "2026-12-15T01:30:06Z"
-        },
-        {
-          "name": "lymvista/DeskDive",
-          "url": "https://github.com/lymvista/DeskDive",
-          "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-          "stars": 80,
-          "created_at": "2026-12-15T09:45:49Z"
-        }
-      ],
-      "releases": [
-        {
-          "tool": "ComfyUI",
-          "repo": "Comfy-Org/ComfyUI",
-          "version": "v0.49.0",
-          "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0",
-          "notes": "ACE Music V1 Flash Seemless Tiling nodes that work on many modern models to generate seemless textures. Use the \"Seemless Tiling\" and \"Seemless Tiling (VAE)\" nodes. Supported model families: Flux,"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "discoveries": [
-        {
-          "name": "pibotspace/PiBot",
-          "url": "https://github.com/pibotspace/PiBot",
-          "description": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots,",
-          "stars": 993,
-          "created_at": "2026-11-21T06:54:24Z"
-        },
-        {
-          "name": "masis-ai/masis-dub",
-          "url": "https://github.com/masis-ai/masis-dub",
-          "description": "Open-source AI video dubbing: translate any video into 600+ languages in the original voices. Runs locally, with Claude, OpenAI or local LLMs.",
-          "stars": 36,
-          "created_at": "2026-12-12T18:57:48Z"
-        }
-      ],
-      "releases": [
-        {
-          "tool": "llama.cpp",
-          "repo": "ggml-org/llama.cpp",
-          "version": "v1.2.0",
-          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
-          "notes": "Overview llama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0, NVIDIA Nemotron 3.5 Decision 8B BF16 and DSpark drafts for Spark 2.5, renames Kolibri to Bienenelfe, and extends the MoE cache with"
-        }
-      ]
-    },
     {
       "date": "2026-12-17",
       "discoveries": [
@@ -697,6 +621,26 @@
         }
       ],
       "releases": []
+    },
+    {
+      "date": "2026-12-23",
+      "discoveries": [
+        {
+          "name": "youpi0214/local-llm-lab",
+          "url": "https://github.com/youpi0214/local-llm-lab",
+          "description": "An agent-guided toolkit for building, deploying, benchmarking, and maintaining your own local-first AI infrastructure. From hardware discovery to hybrid coding orchestration.",
+          "stars": 54,
+          "created_at": "2026-12-21T16:49:32Z"
+        }
+      ],
+      "releases": [
+        {
+          "tool": "LM Studio",
+          "version": "1.2.8",
+          "url": "https://lmstudio.ai/changelog/bionic-v1.2.8",
+          "notes": ""
+        }
+      ]
     }
   ]
 }

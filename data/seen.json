@@ -229,7 +229,9 @@
     "sfumato-ai/seppia",
     "amandajindal/mistral-rs",
     "micha3l8/agent-os",
-    "libdense/softspace-local-ai"
+    "libdense/softspace-local-ai",
+    "mw00/project-maya",
+    "opencacheslow1987/anythingllm"
   ],
   "releases": {
     "ollama/ollama": [
@@ -281,7 +283,8 @@
       "v0.40.22",
       "v0.40.23",
       "v0.40.24",
-      "v0.40.25"
+      "v0.40.25",
+      "v0.40.26"
     ],
     "vllm-project/vllm": [
       "v0.25.1",
@@ -296,7 +299,8 @@
       "v0.32.0",
       "v0.33.0rc3",
       "v0.34.0",
-      "v0.35.0"
+      "v0.35.0",
+      "v0.36.0"
     ],
     "LostRuins/koboldcpp": [
       "v1.117.1",
@@ -392,62 +396,6 @@
     "https://lmstudio.ai/changelog": "1.2.9"
   },
   "history": [
-    {
-      "date": "2026-12-18",
-      "discoveries": [
-        {
-          "name": "web-casa/divemakeup",
-          "url": "https://github.com/web-casa/divemakeup",
-          "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) &",
-          "stars": 415,
-          "created_at": "2026-12-17T04:27:51Z"
-        },
-        {
-          "name": "RitOnchain/awesome-free-private-ai",
-          "url": "https://github.com/RitOnchain/awesome-free-private-ai",
-          "description": "The 54 GB Qwen 3.8 27B AI now fits in 6 GB. Run it free on your laptop and chat with it from your phone. Private, offline, step-by-step guide for Windows, Mac, Linux & Phone.",
-          "stars": 65,
-          "created_at": "2026-12-17T06:54:38Z"
-        },
-        {
-          "name": "elreco/opendive",
-          "url": "https://github.com/elreco/opendive",
-          "description": "Open-source alternative to OpenAI Skydive for Windows, macOS and Linux. Control apps by voice or text with ChatGPT, Gemini Live or offline Ollama and Whisper.",
-          "stars": 61,
-          "created_at": "2026-12-16T11:29:10Z"
-        },
-        {
-          "name": "UllrAI/OpenSkydive",
-          "url": "https://github.com/UllrAI/OpenSkydive",
-          "description": "\ud83d\udd25 An open-source alternative to OpenAI Skydive for macOS, built with SwiftUI and AppKit. Use on-device speech or text for screen guidance and interruptible actions with OpenRouter.",
-          "stars": 51,
-          "created_at": "2026-12-15T07:05:11Z"
-        },
-        {
-          "name": "ariftahab/path-of-assistant",
-          "url": "https://github.com/ariftahab/path-of-assistant",
-          "description": "Path of Assistant \u2014 Open-source, local-first Path of Exile 2 (PoE 2) AI build guide workspace, Path of Building 2 (PoB2) companion & interactive 5,422-node passive tree.",
-          "stars": 50,
-          "created_at": "2026-12-13T14:39:50Z"
-        }
-      ],
-      "releases": [
-        {
-          "tool": "Ollama",
-          "repo": "ollama/ollama",
-          "version": "v0.40.24",
-          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
-          "notes": "MolmoWeb2 Ai2's [molmoweb2]( is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots."
-        },
-        {
-          "tool": "Open WebUI",
-          "repo": "open-webui/open-webui",
-          "version": "v0.14.2",
-          "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.2",
-          "notes": "Added **Folders connected to machines.** When you open a folder with a machine and no preset model, you can start typing while Open WebUI looks for coding agents. In a test where that lookup took 2.5"
-        }
-      ]
-    },
     {
       "date": "2026-12-19",
       "discoveries": [
@@ -665,6 +613,41 @@
           "version": "1.2.9",
           "url": "https://lmstudio.ai/changelog/bionic-v1.2.9",
           "notes": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "discoveries": [
+        {
+          "name": "mw00/project-maya",
+          "url": "https://github.com/mw00/project-maya",
+          "description": "Run 26B-748B open MoE models locally across VRAM, RAM & NVMe on NVIDIA, AMD & Intel Arc (from 8 GB VRAM). Browser dashboard, OpenAI/Anthropic APIs, Linux & Windows.",
+          "stars": 4481,
+          "created_at": "2026-10-06T22:55:13Z"
+        },
+        {
+          "name": "opencacheslow1987/anythingllm",
+          "url": "https://github.com/opencacheslow1987/anythingllm",
+          "description": "For teams deploying private AI assistants, AnythingLLM is the local app that turns documents into chat-ready workspaces and exposes them through a single API.",
+          "stars": 266,
+          "created_at": "2026-12-22T22:44:39Z"
+        }
+      ],
+      "releases": [
+        {
+          "tool": "Ollama",
+          "repo": "ollama/ollama",
+          "version": "v0.40.26",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+          "notes": "More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it"
+        },
+        {
+          "tool": "vLLM",
+          "repo": "vllm-project/vllm",
+          "version": "v0.36.0",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+          "notes": "This release features 1,055 commits from 427 contributors (107 new)! **New models & multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes"
         }
       ]
     }

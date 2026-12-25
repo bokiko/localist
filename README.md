@@ -95,18 +95,16 @@ New projects and tool releases from the past week, refreshed daily by the pipeli
 Essentials table above if you want the trusted beginner picks.*
 
 <!-- NEWS:START -->
-*Updated 2026-12-24*
+*Updated 2026-12-25*
 
 **🆕 New & active projects**
 - [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) — Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务、Windows/macOS 桌面端、扩展市场与本地工坊，统一 OpenAI 兼容接口、多账号池、智能路由、用量统计和自更新。Local AI gateway for DeepSeek Harness, standalone · ⭐ 99807
 - [jesdga95/basalt](https://github.com/jesdga95/basalt) — Local inference engine optimized for NVIDIA Blackwell · ⭐ 8430
+- [mw00/project-maya](https://github.com/mw00/project-maya) — Run 26B-748B open MoE models locally across VRAM, RAM & NVMe on NVIDIA, AMD & Intel Arc (from 8 GB VRAM). Browser dashboard, OpenAI/Anthropic APIs, Linux & Windows. · ⭐ 4481
 - [sfumato-ai/seppia](https://github.com/sfumato-ai/seppia) — Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B, Qwen3.6-35B-A3B, NemoChonk-Nano-95B-A7B, Muse-Glimmer-1.5-30B & Inkling-2-Mini — 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native · ⭐ 1096
 - [IPADS-SAI/Mobiinfer-Android](https://github.com/IPADS-SAI/Mobiinfer-Android) — An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs. · ⭐ 864
-- [web-casa/divemakeup](https://github.com/web-casa/divemakeup) — Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & · ⭐ 415
 
 **📦 Tool releases**
-- [Ollama v0.40.24](https://github.com/ollama/ollama/releases/tag/v0.40.24) — MolmoWeb2 Ai2's [molmoweb2]( is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.
-- [Open WebUI v0.14.2](https://github.com/open-webui/open-webui/releases/tag/v0.14.2) — Added **Folders connected to machines.** When you open a folder with a machine and no preset model, you can start typing while Open WebUI looks for coding agents. In a test where that lookup took 2.5
 - [Open WebUI v0.14.3](https://github.com/open-webui/open-webui/releases/tag/v0.14.3) — Added **Chat controls.** When the machine and working directory labels don’t fit beside the message box, you can find both controls in the “+” menu. Choosing a setting under Tool Permissions returns
 - [Ollama v0.40.25](https://github.com/ollama/ollama/releases/tag/v0.40.25) — mlxrunner: draft the next block behind a lone verification mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import
 - [LM Studio 1.2.7](https://lmstudio.ai/changelog/bionic-v1.2.7)
@@ -115,6 +113,8 @@ Essentials table above if you want the trusted beginner picks.*
 - [KoboldCpp v1.127.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1) — **NEW:** Added support from upstream for various new textgen models, including [Muse Glimmer 1.5 30B]( and [Mistral NemoChonk Nano 95BA7B]( **NEW:** Added optional `.srt` transcription option
 - [ComfyUI v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0) — Optimize resident quantized weights for GEMM Fix portable release CI.
 - [LM Studio 1.2.9](https://lmstudio.ai/changelog/bionic-v1.2.9)
+- [Ollama v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26) — More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it
+- [vLLM v0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) — This release features 1,055 commits from 427 contributors (107 new)! **New models & multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes
 <!-- NEWS:END -->
 
 [Full news archive →](news/)

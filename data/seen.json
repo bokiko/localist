@@ -231,7 +231,9 @@
     "micha3l8/agent-os",
     "libdense/softspace-local-ai",
     "mw00/project-maya",
-    "opencacheslow1987/anythingllm"
+    "opencacheslow1987/anythingllm",
+    "aero-by-ai/live-weights",
+    "oktin-labs/oktin"
   ],
   "releases": {
     "ollama/ollama": [
@@ -396,41 +398,6 @@
     "https://lmstudio.ai/changelog": "1.2.9"
   },
   "history": [
-    {
-      "date": "2026-12-19",
-      "discoveries": [
-        {
-          "name": "Ebony-Vinyl/dsh-our-free-model",
-          "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-          "description": "Our Free Model (OFM) \u672c\u5730 AI \u6a21\u578b\u7f51\u5173\uff1a\u63a5\u5165 DeepSeek\u3001Kimi\u3001GLM\u3001Qwen \u7b49\u514d\u8d39\u4e0e\u81ea\u6709\u8d26\u53f7\u6e20\u9053\uff0c\u63d0\u4f9b DSH \u63d2\u4ef6\u3001\u72ec\u7acb\u670d\u52a1\u3001Windows/macOS \u684c\u9762\u7aef\u3001\u6269\u5c55\u5e02\u573a\u4e0e\u672c\u5730\u5de5\u574a\uff0c\u7edf\u4e00 OpenAI \u517c\u5bb9\u63a5\u53e3\u3001\u591a\u8d26\u53f7\u6c60\u3001\u667a\u80fd\u8def\u7531\u3001\u7528\u91cf\u7edf\u8ba1\u548c\u81ea\u66f4\u65b0\u3002Local AI gateway for DeepSeek Harness, standalone",
-          "stars": 99807,
-          "created_at": "2026-09-24T16:17:19Z"
-        },
-        {
-          "name": "jesdga95/basalt",
-          "url": "https://github.com/jesdga95/basalt",
-          "description": "Local inference engine optimized for NVIDIA Blackwell",
-          "stars": 8430,
-          "created_at": "2026-10-06T22:17:02Z"
-        },
-        {
-          "name": "ehu66666y/gamecue-ai",
-          "url": "https://github.com/ehu66666y/gamecue-ai",
-          "description": "Fast on-device AI for games and embodied AI research. Partial observations, local models and optional review for Godot, Unity and C#. \u2022 \u9762\u5411\u6e38\u620f\u4e0e\u5177\u8eab\u667a\u80fd\u7814\u7a76\u7684\u7aef\u4fa7\u63a8\u7406\u3001\u6709\u9650\u611f\u77e5\u4e0e\u53ef\u9009\u6a21\u578b\u590d\u6838",
-          "stars": 34,
-          "created_at": "2026-12-13T07:09:21Z"
-        }
-      ],
-      "releases": [
-        {
-          "tool": "Open WebUI",
-          "repo": "open-webui/open-webui",
-          "version": "v0.14.3",
-          "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.3",
-          "notes": "Added **Chat controls.** When the machine and working directory labels don\u2019t fit beside the message box, you can find both controls in the \u201c+\u201d menu. Choosing a setting under Tool Permissions returns"
-        }
-      ]
-    },
     {
       "date": "2026-12-20",
       "discoveries": [
@@ -650,6 +617,26 @@
           "notes": "This release features 1,055 commits from 427 contributors (107 new)! **New models & multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes"
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "discoveries": [
+        {
+          "name": "Aero-by-AI/live-weights",
+          "url": "https://github.com/Aero-by-AI/live-weights",
+          "description": "Live weight editor for a running local LLM, and a harness for the model to study and edit itself. No training.",
+          "stars": 92,
+          "created_at": "2026-12-21T19:23:29Z"
+        },
+        {
+          "name": "oktin-labs/oktin",
+          "url": "https://github.com/oktin-labs/oktin",
+          "description": "Headless LLM inference engine (Rust runtime + native GPU kernels) \u2014 1.13 MiB, direct SafeTensors, private by default.",
+          "stars": 56,
+          "created_at": "2026-12-21T15:13:28Z"
+        }
+      ],
+      "releases": []
     }
   ]
 }

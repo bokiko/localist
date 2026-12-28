@@ -95,17 +95,16 @@ New projects and tool releases from the past week, refreshed daily by the pipeli
 Essentials table above if you want the trusted beginner picks.*
 
 <!-- NEWS:START -->
-*Updated 2026-12-27*
+*Updated 2026-12-28*
 
 **🆕 New & active projects**
 - [mw00/project-maya](https://github.com/mw00/project-maya) — Run 26B-748B open MoE models locally across VRAM, RAM & NVMe on NVIDIA, AMD & Intel Arc (from 8 GB VRAM). Browser dashboard, OpenAI/Anthropic APIs, Linux & Windows. · ⭐ 4481
+- [starixs/StarDive](https://github.com/starixs/StarDive) — Native voice & screen AI agent for macOS & Windows: background AX actions, Agent Island, BYOK, Ollama & MCP. 原生语音桌面 AI Agent，人机交互新范式。 · ⭐ 1114
 - [sfumato-ai/seppia](https://github.com/sfumato-ai/seppia) — Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B, Qwen3.6-35B-A3B, NemoChonk-Nano-95B-A7B, Muse-Glimmer-1.5-30B & Inkling-2-Mini — 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native · ⭐ 1096
 - [IPADS-SAI/Mobiinfer-Android](https://github.com/IPADS-SAI/Mobiinfer-Android) — An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs. · ⭐ 864
-- [Madisonkoc/llamabot](https://github.com/Madisonkoc/llamabot) — Routes chat messages to local language models with tool calling and memory in Llamabot. · ⭐ 438
-- [opencacheslow1987/anythingllm](https://github.com/opencacheslow1987/anythingllm) — For teams deploying private AI assistants, AnythingLLM is the local app that turns documents into chat-ready workspaces and exposes them through a single API. · ⭐ 266
+- [FrigadeHQ/hob](https://github.com/FrigadeHQ/hob) — An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and · ⭐ 675
 
 **📦 Tool releases**
-- [KoboldCpp v1.127](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127) — **NEW:** Added support from upstream for various new textgen models, including [Muse Glimmer 1.5 30B]( and [Mistral NemoChonk Nano 95BA7B]( **NEW:** Added optional `.srt` transcription option
 - [LM Studio 1.2.8](https://lmstudio.ai/changelog/bionic-v1.2.8)
 - [KoboldCpp v1.127.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1) — **NEW:** Added support from upstream for various new textgen models, including [Muse Glimmer 1.5 30B]( and [Mistral NemoChonk Nano 95BA7B]( **NEW:** Added optional `.srt` transcription option
 - [ComfyUI v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0) — Optimize resident quantized weights for GEMM Fix portable release CI.

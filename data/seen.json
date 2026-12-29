@@ -241,7 +241,12 @@
     "frigadehq/hob",
     "oy-ai/konyok",
     "alesha-pro/tundra",
-    "muhammadsadiyev/zllm"
+    "muhammadsadiyev/zllm",
+    "popcornnnnnnnn/chatvault-mcp",
+    "timoncool/speech-studio",
+    "farrashaykar/anywheremcp",
+    "elsyegvirre/clipbrain",
+    "voyager67/freefall-windows"
   ],
   "releases": {
     "ollama/ollama": [
@@ -406,40 +411,6 @@
     "https://lmstudio.ai/changelog": "1.2.9"
   },
   "history": [
-    {
-      "date": "2026-12-22",
-      "discoveries": [
-        {
-          "name": "IPADS-SAI/Mobiinfer-Android",
-          "url": "https://github.com/IPADS-SAI/Mobiinfer-Android",
-          "description": "An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.",
-          "stars": 864,
-          "created_at": "2026-10-15T04:30:02Z"
-        },
-        {
-          "name": "shreyvaughn/osmodive",
-          "url": "https://github.com/shreyvaughn/osmodive",
-          "description": "Free, open source alternative to OpenAI Skydive for Mac. Talk and AI clicks, types and scrolls for you: a voice-controlled computer-use agent for macOS on your Claude plan, ChatGPT plan, local model",
-          "stars": 88,
-          "created_at": "2026-12-16T20:49:34Z"
-        },
-        {
-          "name": "Limbo0x01/osm",
-          "url": "https://github.com/Limbo0x01/osm",
-          "description": "The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.",
-          "stars": 70,
-          "created_at": "2026-12-21T11:06:27Z"
-        },
-        {
-          "name": "AliceArchiveX/CausalElastic-750B",
-          "url": "https://github.com/AliceArchiveX/CausalElastic-750B",
-          "description": "Run the official DeepSeek-V4.1-Flash-1214 (748B / 475 GB) directly on consumer Windows PCs from 8 GB VRAM + 32 GB RAM \u2014 no 1\u20132 bit GGUF, 0 GB extra disk, 4.4\u20137.2 tok/s decode.",
-          "stars": 51,
-          "created_at": "2026-12-19T04:53:30Z"
-        }
-      ],
-      "releases": []
-    },
     {
       "date": "2026-12-23",
       "discoveries": [
@@ -634,6 +605,47 @@
           "description": "Fast local LLM inference & SSD document memory in C",
           "stars": 42,
           "created_at": "2026-12-26T01:58:31Z"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "date": "2026-12-29",
+      "discoveries": [
+        {
+          "name": "Popcornnnnnnnn/chatvault-mcp",
+          "url": "https://github.com/Popcornnnnnnnn/chatvault-mcp",
+          "description": "Unofficial local chat archive, search and MCP retrieval for your own Desktop Chat 4.x history. Local SQLCipher 4 reads, no telemetry, read-only by default.",
+          "stars": 524,
+          "created_at": "2026-11-17T01:40:46Z"
+        },
+        {
+          "name": "timoncool/speech-studio",
+          "url": "https://github.com/timoncool/speech-studio",
+          "description": "Free offline AI voice studio for Windows \u2014 text-to-speech with cloned and built-in voices, and speech recognition with speakers. Russian done right. 100% local, one native .exe, zero Python.",
+          "stars": 503,
+          "created_at": "2026-10-15T03:29:07Z"
+        },
+        {
+          "name": "farrashaykar/AnywhereMCP",
+          "url": "https://github.com/farrashaykar/AnywhereMCP",
+          "description": "Self-hosted MCP gateway in Rust. Give AI assistants scoped access to your dev machine or server, with human approvals and audit logs.",
+          "stars": 110,
+          "created_at": "2026-12-25T19:17:23Z"
+        },
+        {
+          "name": "elsyegvirre/ClipBrain",
+          "url": "https://github.com/elsyegvirre/ClipBrain",
+          "description": "AI-powered clipboard manager that runs 100% locally. Fix grammar, extract data, translate, and format text with one hotkey.",
+          "stars": 37,
+          "created_at": "2026-12-29T12:10:09Z"
+        },
+        {
+          "name": "voyager67/freefall-windows",
+          "url": "https://github.com/voyager67/freefall-windows",
+          "description": "\ud83e\ude82 Freefall for Windows \u2014 The #1 open-source OpenAI Skydive alternative, now native on Windows 10/11. Talk, it clicks. Voice + screen AI desktop agent built with Rust & Tauri v2. Works with Gemini,",
+          "stars": 31,
+          "created_at": "2026-12-23T08:34:41Z"
         }
       ],
       "releases": []

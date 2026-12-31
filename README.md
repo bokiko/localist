@@ -95,19 +95,16 @@ New projects and tool releases from the past week, refreshed daily by the pipeli
 Essentials table above if you want the trusted beginner picks.*
 
 <!-- NEWS:START -->
-*Updated 2026-12-30*
+*Updated 2026-12-31*
 
 **🆕 New & active projects**
 - [mw00/project-maya](https://github.com/mw00/project-maya) — Run 26B-748B open MoE models locally across VRAM, RAM & NVMe on NVIDIA, AMD & Intel Arc (from 8 GB VRAM). Browser dashboard, OpenAI/Anthropic APIs, Linux & Windows. · ⭐ 4481
+- [LocalMaxxer/LocalMaxxer](https://github.com/LocalMaxxer/LocalMaxxer) — Qwen 4 at 100 tok/s and DeepSeek V4.1 at 30 tok/s on an 8 GB GPU. Private, offline and free. Rust + Vulkan engine for Windows, Mac and Linux. · ⭐ 1470
 - [starixs/StarDive](https://github.com/starixs/StarDive) — Native voice & screen AI agent for macOS & Windows: background AX actions, Agent Island, BYOK, Ollama & MCP. 原生语音桌面 AI Agent，人机交互新范式。 · ⭐ 1114
-- [sfumato-ai/seppia](https://github.com/sfumato-ai/seppia) — Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B, Qwen3.6-35B-A3B, NemoChonk-Nano-95B-A7B, Muse-Glimmer-1.5-30B & Inkling-2-Mini — 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native · ⭐ 1096
 - [FrigadeHQ/hob](https://github.com/FrigadeHQ/hob) — An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and · ⭐ 675
 - [FrigadeHQ/wainscot](https://github.com/FrigadeHQ/wainscot) — An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and · ⭐ 672
 
 **📦 Tool releases**
-- [KoboldCpp v1.127.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1) — **NEW:** Added support from upstream for various new textgen models, including [Muse Glimmer 1.5 30B]( and [Mistral NemoChonk Nano 95BA7B]( **NEW:** Added optional `.srt` transcription option
-- [ComfyUI v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0) — Optimize resident quantized weights for GEMM Fix portable release CI.
-- [LM Studio 1.2.9](https://lmstudio.ai/changelog/bionic-v1.2.9)
 - [Ollama v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26) — More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it
 - [vLLM v0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) — This release features 1,055 commits from 427 contributors (107 new)! **New models & multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes
 <!-- NEWS:END -->

@@ -95,18 +95,17 @@ New projects and tool releases from the past week, refreshed daily by the pipeli
 Essentials table above if you want the trusted beginner picks.*
 
 <!-- NEWS:START -->
-*Updated 2026-12-31*
+*Updated 2027-01-01*
 
 **🆕 New & active projects**
-- [mw00/project-maya](https://github.com/mw00/project-maya) — Run 26B-748B open MoE models locally across VRAM, RAM & NVMe on NVIDIA, AMD & Intel Arc (from 8 GB VRAM). Browser dashboard, OpenAI/Anthropic APIs, Linux & Windows. · ⭐ 4481
+- [mw00/MayaEngine](https://github.com/mw00/MayaEngine) — An inference engine that runs large language models locally on NVIDIA, AMD, and Intel hardware you already own. · ⭐ 4629
 - [LocalMaxxer/LocalMaxxer](https://github.com/LocalMaxxer/LocalMaxxer) — Qwen 4 at 100 tok/s and DeepSeek V4.1 at 30 tok/s on an 8 GB GPU. Private, offline and free. Rust + Vulkan engine for Windows, Mac and Linux. · ⭐ 1470
 - [starixs/StarDive](https://github.com/starixs/StarDive) — Native voice & screen AI agent for macOS & Windows: background AX actions, Agent Island, BYOK, Ollama & MCP. 原生语音桌面 AI Agent，人机交互新范式。 · ⭐ 1114
 - [FrigadeHQ/hob](https://github.com/FrigadeHQ/hob) — An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and · ⭐ 675
 - [FrigadeHQ/wainscot](https://github.com/FrigadeHQ/wainscot) — An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and · ⭐ 672
 
 **📦 Tool releases**
-- [Ollama v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26) — More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it
-- [vLLM v0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) — This release features 1,055 commits from 427 contributors (107 new)! **New models & multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes
+- [llama.cpp v1.3.0](https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0) — Overview llama.cpp v1.3.0 adds Aion Instruct, Quark, Mistral NemoChonk Nano/Flash, GLM-5.4, MiniCPM-o 5.5, Granite Docling V2, Glimmer 1.5 and HY4 Flash DFly2 support, expands MoE caching with a
 <!-- NEWS:END -->
 
 [Full news archive →](news/)

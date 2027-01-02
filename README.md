@@ -95,7 +95,7 @@ New projects and tool releases from the past week, refreshed daily by the pipeli
 Essentials table above if you want the trusted beginner picks.*
 
 <!-- NEWS:START -->
-*Updated 2027-01-01*
+*Updated 2027-01-02*
 
 **🆕 New & active projects**
 - [mw00/MayaEngine](https://github.com/mw00/MayaEngine) — An inference engine that runs large language models locally on NVIDIA, AMD, and Intel hardware you already own. · ⭐ 4629

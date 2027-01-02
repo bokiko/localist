@@ -254,7 +254,8 @@
     "afewwordsfromleo/cantonese-tts-skill",
     "inbharatai/unoone-power",
     "smukh/founder-decisions",
-    "lumacodes/obsidianshe"
+    "lumacodes/obsidianshe",
+    "aladawymuhammed5-ui/video-way"
   ],
   "releases": {
     "ollama/ollama": [
@@ -420,26 +421,6 @@
     "https://lmstudio.ai/changelog": "1.2.9"
   },
   "history": [
-    {
-      "date": "2026-12-26",
-      "discoveries": [
-        {
-          "name": "Aero-by-AI/live-weights",
-          "url": "https://github.com/Aero-by-AI/live-weights",
-          "description": "Live weight editor for a running local LLM, and a harness for the model to study and edit itself. No training.",
-          "stars": 92,
-          "created_at": "2026-12-21T19:23:29Z"
-        },
-        {
-          "name": "oktin-labs/oktin",
-          "url": "https://github.com/oktin-labs/oktin",
-          "description": "Headless LLM inference engine (Rust runtime + native GPU kernels) \u2014 1.13 MiB, direct SafeTensors, private by default.",
-          "stars": 56,
-          "created_at": "2026-12-21T15:13:28Z"
-        }
-      ],
-      "releases": []
-    },
     {
       "date": "2026-12-27",
       "discoveries": [
@@ -630,6 +611,19 @@
           "notes": "Overview llama.cpp v1.3.0 adds Aion Instruct, Quark, Mistral NemoChonk Nano/Flash, GLM-5.4, MiniCPM-o 5.5, Granite Docling V2, Glimmer 1.5 and HY4 Flash DFly2 support, expands MoE caching with a"
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "discoveries": [
+        {
+          "name": "aladawymuhammed5-ui/video-way",
+          "url": "https://github.com/aladawymuhammed5-ui/video-way",
+          "description": "Arabic-first video editor for Windows. Turn scripts into vertical reels with Chromium, FFmpeg and Python. Local captions, color grading and MCP tools. | \u0645\u0648\u0646\u062a\u0627\u062c \u0631\u064a\u0644\u0632 \u0628\u0627\u0644\u0639\u0631\u0628\u064a",
+          "stars": 38,
+          "created_at": "2026-12-30T21:12:52Z"
+        }
+      ],
+      "releases": []
     }
   ]
 }
